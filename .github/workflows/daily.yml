@@ -1,1 +1,63 @@
 
+name: netease-daily
+
+on:
+  schedule:
+    # UTC 23:20 = 北京时间次日 07:20。GitHub 定时会有几分钟到半小时延迟，无妨。
+    - cron: "20 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: netease-daily
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Start NetEase API
+        run: |
+          docker run -d --name ncm-api -p 3000:3000 moefurina/ncm-api:latest
+          for i in $(seq 1 40); do
+            if curl -sf -o /dev/null "http://127.0.0.1:3000/login/status"; then
+              echo "ncm-api ready after ${i}s"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "ncm-api 未就绪，日志如下："
+          docker logs --tail 80 ncm-api || true
+          exit 1
+
+      - name: Export daily recommendation
+        env:
+          NETEASE_COOKIE: ${{ secrets.NETEASE_COOKIE }}
+          NCM_API_BASE: http://127.0.0.1:3000
+          STOREFRONT: cn
+        run: python scripts/fetch_recommend.py
+
+      - name: Commit
+        run: |
+          git config user.name "netease-daily"
+          git config user.email "actions@users.noreply.github.com"
+          git add daily raw
+          if git diff --staged --quiet; then
+            echo "今天没有变化，跳过提交"
+          else
+            git commit -m "daily: $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - name: Cleanup
+        if: always()
+        run: docker rm -f ncm-api || true
