@@ -12,6 +12,7 @@
   NETEASE_COOKIE  必填，网易云网页登录后的 cookie 串
   NCM_API_BASE    默认 http://127.0.0.1:3000（本地 ncm-api 地址）
   STOREFRONT      默认 cn（Apple Music 商店区域）
+  REAL_IP         默认 116.25.146.177，伪装国内 IP，避免海外 runner 被降级推荐
 """
 
 import json
@@ -30,7 +31,11 @@ CN_TZ = timezone(timedelta(hours=8))
 API = os.environ.get("NCM_API_BASE", "http://127.0.0.1:3000").rstrip("/")
 COOKIE = (os.environ.get("NETEASE_COOKIE") or "").strip()
 STOREFRONT = os.environ.get("STOREFRONT", "cn").strip() or "cn"
+REAL_IP = os.environ.get("REAL_IP", "116.25.146.177").strip()
 ROOT = Path(__file__).resolve().parent.parent
+
+# iTunes 检索异常计数：0 匹配时必须能看出是「歌不在曲库」还是「请求失败」
+APPLE_ERR = {"count": 0, "first": ""}
 
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) "
       "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1")
@@ -114,27 +119,65 @@ def artist_sim(raw_artist: str, candidate: str) -> float:
     return max(sim(base_norm(p), base_norm(candidate)) for p in parts)
 
 
-def pick_songs(data: dict) -> list:
-    body = data.get("data") if isinstance(data.get("data"), dict) else data
-    return body.get("dailySongs") or body.get("recommend") or []
+def with_auth(extra: dict = None) -> str:
+    params = {"cookie": COOKIE, "timestamp": int(time.time() * 1000)}
+    if REAL_IP:
+        params["realIP"] = REAL_IP
+    if extra:
+        params.update(extra)
+    return urlencode(params)
 
 
-def fetch_daily() -> list:
+def check_login() -> dict:
+    """先确认 cookie 到底认出了哪个账号。认不出账号，后面的日推一定是假的。"""
     if not COOKIE:
-        fail("缺少 NETEASE_COOKIE 环境变量，无法取每日推荐。")
-    query = urlencode({"cookie": COOKIE, "timestamp": int(time.time() * 1000)})
+        fail("缺少 NETEASE_COOKIE 环境变量。")
     try:
-        data = get_json(f"{API}/recommend/songs?{query}")
+        data = get_json(f"{API}/login/status?{with_auth()}", tries=2)
     except Exception as exc:  # noqa: BLE001
-        fail(f"调用网易云接口失败（ncm-api 是否已启动？）：{exc}")
+        fail(f"调用 /login/status 失败（ncm-api 是否已启动？）：{exc}")
+
+    body = data.get("data") if isinstance(data.get("data"), dict) else {}
+    profile = body.get("profile") or {}
+    account = body.get("account") or {}
+    info = {
+        "nickname": profile.get("nickname") or "",
+        "userId": profile.get("userId") or account.get("id") or "",
+        "code": data.get("code"),
+    }
+    if not info["userId"]:
+        fail(
+            "cookie 没有带出账号身份（/login/status 未返回 userId），所以接口给的是游客推荐。\n"
+            "请检查 NETEASE_COOKIE 是否包含 MUSIC_U= 那一段，且中间没有换行、没有被截断。\n"
+            f"接口返回片段：{json.dumps(data, ensure_ascii=False)[:400]}"
+        )
+    print(f"登录账号：{info['nickname']}（userId={info['userId']}）")
+    return info
+
+
+def fetch_daily() -> tuple:
+    """返回 (歌曲列表, 数据来源字段)。来源必须是 dailySongs 才是真日推。"""
+    try:
+        data = get_json(f"{API}/recommend/songs?{with_auth()}")
+    except Exception as exc:  # noqa: BLE001
+        fail(f"调用 /recommend/songs 失败（ncm-api 是否已启动？）：{exc}")
 
     code = data.get("code")
-    songs = pick_songs(data)
-    if not songs:
-        fail(f"未取到每日推荐数据（code={code}），多半是 cookie 失效，请更新 NETEASE_COOKIE。"
-             f"返回片段：{json.dumps(data, ensure_ascii=False)[:300]}")
-    print(f"取到 {len(songs)} 首每日推荐")
-    return songs
+    body = data.get("data") if isinstance(data.get("data"), dict) else data
+    daily = body.get("dailySongs")
+    fallback = body.get("recommend")
+
+    if isinstance(daily, list) and daily:
+        print(f"取到 {len(daily)} 首，数据来源字段：dailySongs（每日推荐）")
+        return daily, "dailySongs"
+
+    if isinstance(fallback, list) and fallback:
+        print(f"!! 取到 {len(fallback)} 首，但来源字段是 recommend 而不是 dailySongs。")
+        print("!! 这是接口降级后的推荐，不是你的每日推荐，不要导入。")
+        return fallback, "recommend"
+
+    fail(f"未取到推荐数据（code={code}），cookie 可能已失效。"
+         f"返回片段：{json.dumps(data, ensure_ascii=False)[:400]}")
 
 
 def flatten(song: dict) -> dict:
@@ -170,7 +213,11 @@ def match_apple(song: dict) -> dict:
     })
     try:
         res = get_json(f"https://itunes.apple.com/search?{query}", tries=2)
-    except Exception:  # noqa: BLE001
+    except Exception as exc:  # noqa: BLE001
+        APPLE_ERR["count"] += 1
+        if not APPLE_ERR["first"]:
+            APPLE_ERR["first"] = str(exc)[:200]
+            print(f"!! iTunes 检索失败：{exc}")
         return {}
 
     best, best_score = None, 0.0
@@ -201,8 +248,23 @@ def match_apple(song: dict) -> dict:
 
 def main() -> int:
     today = datetime.now(CN_TZ).strftime("%Y-%m-%d")
-    songs = [flatten(s) for s in fetch_daily()]
+    login = check_login()
+    raw_songs, source = fetch_daily()
+    songs = [flatten(s) for s in raw_songs]
     songs = [s for s in songs if s["name"]]
+
+    if source != "dailySongs":
+        (ROOT / "raw").mkdir(exist_ok=True)
+        suspect = ROOT / "raw" / f"{today}.suspect.json"
+        suspect.write_text(json.dumps(
+            {"account": login, "source": source, "songs": raw_songs},
+            ensure_ascii=False, indent=2), encoding="utf-8")
+        fail(
+            f"拿到的是降级推荐（{len(songs)} 首，来源字段 {source}），不是每日推荐 dailySongs。\n"
+            f"账号：{login['nickname']}（userId {login['userId']}）。\n"
+            "常见原因：cookie 只带了部分登录态、账号被风控、或出口 IP 被降级。\n"
+            f"原始返回已存到 raw/{today}.suspect.json，本次未生成待导入清单。"
+        )
 
     matched_count = 0
     q_lines, txt_lines, records = [], [], []
@@ -244,8 +306,13 @@ def main() -> int:
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as f:
             f.write(f"## {today} 每日推荐\n\n")
+            f.write(f"- 账号：{login['nickname']}（userId {login['userId']}），来源字段：`{source}`\n")
             f.write(f"- 共 {len(songs)} 首，预匹配 {matched_count} 首（{rate:.0f}%）\n")
             f.write(f"- 清单：`daily/{today}.q.txt`（供快捷指令）、`daily/{today}.txt`（供 ClipTunes 文本导入）\n")
+            if APPLE_ERR["count"]:
+                f.write(f"- iTunes 检索失败 {APPLE_ERR['count']} 次，首条：`{APPLE_ERR['first']}`\n")
+            elif matched_count == 0:
+                f.write(f"- iTunes 请求全部正常但 0 匹配：这些歌在 storefront=`{STOREFRONT}` 确实没有，可尝试改 STOREFRONT\n")
             miss = [f"{r['name']} - {r['artist']}" for r in records if not r["apple"]]
             if miss:
                 f.write(f"\n未预匹配 {len(miss)} 首，快捷指令会走模糊搜索兜底：\n\n")
