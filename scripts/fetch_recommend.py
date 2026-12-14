@@ -4,7 +4,7 @@
 网易云「每日推荐」-> Apple Music 曲目匹配 -> 输出手机端可直接消费的清单
 
 产出（仓库根目录下）：
-  daily/YYYY-MM-DD.q.txt   每行一个检索串「歌名 歌手」，供 iOS 快捷指令逐行读取
+  daily/YYYY-MM-DD.q.txt   检索串用 | 连接成单行，供 iOS 快捷指令按自定义分隔符拆分
   daily/YYYY-MM-DD.txt     每行「歌名 - 歌手 - 专辑」，可粘进 ClipTunes / TuneMyMusic 的文本导入
   raw/YYYY-MM-DD.json      结构化数据，日后改做全自动写入时复用
 
@@ -30,7 +30,11 @@ from urllib.request import Request, urlopen
 CN_TZ = timezone(timedelta(hours=8))
 API = os.environ.get("NCM_API_BASE", "http://127.0.0.1:3000").rstrip("/")
 COOKIE = (os.environ.get("NETEASE_COOKIE") or "").strip()
-STOREFRONT = os.environ.get("STOREFRONT", "cn").strip() or "cn"
+STOREFRONT = os.environ.get("STOREFRONT", "hk").strip() or "hk"
+# iTunes Search 的 cn 商店已不返回任何结果（中英文均 0 条），自动退到 hk 做参考匹配
+if STOREFRONT == "cn":
+    print("!! iTunes Search 的 cn 商店返回 0 条，预匹配改用 hk 参考；清单内容不受影响")
+    STOREFRONT = "hk"
 REAL_IP = os.environ.get("REAL_IP", "116.25.146.177").strip()
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -273,10 +277,13 @@ def main() -> int:
         if match:
             matched_count += 1
         artist_main = song["artists"][0] if song["artists"] else ""
-        query_line = re.sub(r"[\t\r\n]+", " ", f"{match.get('title') or song['name']} {match.get('artist') or artist_main}").strip()
+        # 检索串固定用网易云的原始歌名与主歌手（简体），不采用 Apple 侧标题：
+        # 参考匹配走的是 hk 商店，标题多为繁体，拿去国区搜反而更差。
+        # 分隔符 | 会被清掉，因为它同时是清单的分隔符
+        query_line = re.sub(r"[\t\r\n|]+", " ", f"{song['name']} {artist_main}").strip()
         q_lines.append(query_line)
-        label = "OK " if match else "-- "
-        txt_lines.append(f"{label}{song['name']} - {song['artist']} - {song['album']}".rstrip(" -"))
+        # txt 给 ClipTunes / TuneMyMusic 文本导入用，不能带状态前缀，否则会被当成歌名的一部分
+        txt_lines.append(f"{song['name']} - {song['artist']} - {song['album']}".rstrip(" -"))
         records.append({**song, "apple": match})
         print(f"[{idx:02d}/{len(songs)}] {'命中' if match else '未匹配'}  {song['name']} - {song['artist']}")
         time.sleep(0.6)
@@ -288,7 +295,9 @@ def main() -> int:
     t_path = ROOT / "daily" / f"{today}.txt"
     j_path = ROOT / "raw" / f"{today}.json"
 
-    q_path.write_text("\n".join(q_lines) + "\n", encoding="utf-8")
+    # q.txt 用 | 连接成单行：快捷指令「拆分文本」按自定义分隔符 | 拆分，
+    # 不依赖换行符，避免 \n 与 \r\n 识别差异导致拆分失败
+    q_path.write_text("|".join(q_lines) + "\n", encoding="utf-8")
     t_path.write_text("\n".join(txt_lines) + "\n", encoding="utf-8")
     j_path.write_text(json.dumps({
         "date": today,
@@ -309,10 +318,11 @@ def main() -> int:
             f.write(f"- 账号：{login['nickname']}（userId {login['userId']}），来源字段：`{source}`\n")
             f.write(f"- 共 {len(songs)} 首，预匹配 {matched_count} 首（{rate:.0f}%）\n")
             f.write(f"- 清单：`daily/{today}.q.txt`（供快捷指令）、`daily/{today}.txt`（供 ClipTunes 文本导入）\n")
+            f.write(f"- 预匹配仅作参考（storefront=`{STOREFRONT}`）。iTunes Search 的 cn 商店已不返回结果，真正的匹配由手机端 MusicKit 完成\n")
             if APPLE_ERR["count"]:
                 f.write(f"- iTunes 检索失败 {APPLE_ERR['count']} 次，首条：`{APPLE_ERR['first']}`\n")
             elif matched_count == 0:
-                f.write(f"- iTunes 请求全部正常但 0 匹配：这些歌在 storefront=`{STOREFRONT}` 确实没有，可尝试改 STOREFRONT\n")
+                f.write(f"- 参考匹配 0 命中，属正常，不影响导入\n")
             miss = [f"{r['name']} - {r['artist']}" for r in records if not r["apple"]]
             if miss:
                 f.write(f"\n未预匹配 {len(miss)} 首，快捷指令会走模糊搜索兜底：\n\n")
