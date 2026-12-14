@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-14",
+  "storefront": "cn",
+  "total": 32,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 3453304463,
+      "name": "降温",
+      "artists": [
+        "Zzh"
+      ],
+      "artist": "Zzh",
+      "album": "降温",
+      "duration_ms": 199229,
+      "apple": {}
+    },
+    {
+      "id": 2163210456,
+      "name": "两 难",
+      "artists": [
+        "加木"
+      ],
+      "artist": "加木",
+      "album": "两 难",
+      "duration_ms": 170000,
+      "apple": {}
+    },
+    {
+      "id": 1922888354,
+      "name": "苦茶子",
+      "artists": [
+        "Starling8",
+        "DRODUMANA",
+        "FIVESTAR"
+      ],
+      "artist": "Starling8 / DRODUMANA / FIVESTAR",
+      "album": "埋汰",
+      "duration_ms": 170796,
+      "apple": {}
+    },
+    {
+      "id": 1391891631,
+      "name": "嗜好",
+      "artists": [
+        "颜人中"
+      ],
+      "artist": "颜人中",
+      "album": "嗜好",
+      "duration_ms": 284113,
+      "apple": {}
+    },
+    {
+      "id": 3342319503,
+      "name": "明知故犯",
+      "artists": [
+        "Max李玄"
+      ],
+      "artist": "Max李玄",
+      "album": "失温",
+      "duration_ms": 166416,
+      "apple": {}
+    },
+    {
+      "id": 1827600686,
+      "name": "还是会想你",
+      "artists": [
+        "林达浪",
+        "h3R3"
+      ],
+      "artist": "林达浪 / h3R3",
+      "album": "还是会想你",
+      "duration_ms": 190063,
+      "apple": {}
+    },
+    {
+      "id": 2648204040,
+      "name": "锈 (我们两个都拉过勾)",
+      "artists": [
+        "江辰"
+      ],
+      "artist": "江辰",
+      "album": "瘾",
+      "duration_ms": 221544,
+      "apple": {}
+    },
+    {
+      "id": 1895330088,
+      "name": "予你",
+      "artists": [
+        "队长"
+      ],
+      "artist": "队长",
+      "album": "予你",
+      "duration_ms": 231349,
+      "apple": {}
+    },
+    {
+      "id": 1456890009,
+      "name": "罗生门（Follow）",
+      "artists": [
+        "梨冻紧",
+        "Wiz_H张子豪"
+      ],
+      "artist": "梨冻紧 / Wiz_H张子豪",
+      "album": "罗生门（Follow）",
+      "duration_ms": 243754,
+      "apple": {}
+    },
+    {
+      "id": 2166584564,
+      "name": "小孩",
+      "artists": [
+        "罗森涛"
+      ],
+      "artist": "罗森涛",
+      "album": "为何离开",
+      "duration_ms": 219865,
+      "apple": {}
+    },
+    {
+      "id": 3448039922,
+      "name": "茉茉",
+      "artists": [
+        "Nzwin 黄跃成"
+      ],
+      "artist": "Nzwin 黄跃成",
+      "album": "茉茉",
+      "duration_ms": 120169,
+      "apple": {}
+    },
+    {
+      "id": 1303464858,
+      "name": "于是",
+      "artists": [
+        "郑润泽"
+      ],
+      "artist": "郑润泽",
+      "album": "于是",
+      "duration_ms": 232835,
+      "apple": {}
+    },
+    {
+      "id": 1918576268,
+      "name": "红",
+      "artists": [
+        "罗言"
+      ],
+      "artist": "罗言",
+      "album": "When the world is came，take it！",
+      "duration_ms": 161585,
+      "apple": {}
+    },
+    {
+      "id": 2078101758,
+      "name": "时过境迁",
+      "artists": [
+        "苏艺馨Chency"
+      ],
+      "artist": "苏艺馨Chency",
+      "album": "时过境迁",
+      "duration_ms": 269117,
+      "apple": {}
+    },
+    {
+      "id": 3440961675,
+      "name": "睡前别想太多",
+      "artists": [
+        "李雨霏_晚饭"
+      ],
+      "artist": "李雨霏_晚饭",
+      "album": "睡前别想太多",
+      "duration_ms": 210079,
+      "apple": {}
+    },
+    {
+      "id": 1851652156,
+      "name": "忘不掉的你",
+      "artists": [
+        "h3R3"
+      ],
+      "artist": "h3R3",
+      "album": "忘不掉的你",
+      "duration_ms": 172173,
+      "apple": {}
+    },
+    {
+      "id": 1927693793,
+      "name": "再等冬天(Memories)",
+      "artists": [
+        "h3R3"
+      ],
+      "artist": "h3R3",
+      "album": "故事商铺·上",
+      "duration_ms": 168000,
+      "apple": {}
+    },
+    {
+      "id": 1443838552,
+      "name": "他只是经过",
+      "artists": [
+        "h3R3",
+        "高旭"
+      ],
+      "artist": "h3R3 / 高旭",
+      "album": "他只是经过",
+      "duration_ms": 215381,
+      "apple": {}
+    },
+    {
+      "id": 1406649619,
+      "name": "有些",
+      "artists": [
+        "颜人中"
+      ],
+      "artist": "颜人中",
+      "album": "失眠症候群",
+      "duration_ms": 229523,
+      "apple": {}
+    },
+    {
+      "id": 2018733994,
+      "name": "遐想",
+      "artists": [
+        "郑润泽"
+      ],
+      "artist": "郑润泽",
+      "album": "梦游",
+      "duration_ms": 189719,
+      "apple": {}
+    },
+    {
+      "id": 1842728629,
+      "name": "如果呢",
+      "artists": [
+        "郑润泽"
+      ],
+      "artist": "郑润泽",
+      "album": "如果呢",
+      "duration_ms": 257532,
+      "apple": {}
+    },
+    {
+      "id": 1926623288,
+      "name": "小胡同",
+      "artists": [
+        "郑润泽"
+      ],
+      "artist": "郑润泽",
+      "album": "小胡同",
+      "duration_ms": 276588,
+      "apple": {}
+    },
+    {
+      "id": 1406083061,
+      "name": "你",
+      "artists": [
+        "郑润泽"
+      ],
+      "artist": "郑润泽",
+      "album": "你",
+      "duration_ms": 254781,
+      "apple": {}
+    },
+    {
+      "id": 3432673025,
+      "name": "伪造3.0",
+      "artists": [
+        "藤竹京",
+        "DY",
+        "鯨"
+      ],
+      "artist": "藤竹京 / DY / 鯨",
+      "album": "伪造3.0",
+      "duration_ms": 91162,
+      "apple": {}
+    },
+    {
+      "id": 2724692015,
+      "name": "富士山下",
+      "artists": [
+        "陈奕迅"
+      ],
+      "artist": "陈奕迅",
+      "album": "逛街随身听 BGM",
+      "duration_ms": 259133,
+      "apple": {}
+    },
+    {
+      "id": 3387791686,
+      "name": "Farewell",
+      "artists": [
+        "Varlan"
+      ],
+      "artist": "Varlan",
+      "album": "Farewell",
+      "duration_ms": 196821,
+      "apple": {}
+    },
+    {
+      "id": 190746,
+      "name": "怎么会狠心伤害我",
+      "artists": [
+        "郑源"
+      ],
+      "artist": "郑源",
+      "album": "源情歌",
+      "duration_ms": 268653,
+      "apple": {}
+    },
+    {
+      "id": 2057277796,
+      "name": "舂不睌DJ",
+      "artists": [
+        "DJ啊智"
+      ],
+      "artist": "DJ啊智",
+      "album": "星空",
+      "duration_ms": 189250,
+      "apple": {}
+    },
+    {
+      "id": 3337662778,
+      "name": "HEAVENLY JUMPSTYLE 2 ( Insomnia)",
+      "artists": [
+        "SMYE"
+      ],
+      "artist": "SMYE",
+      "album": "HEAVENLY JUMPSTYLE",
+      "duration_ms": 118485,
+      "apple": {}
+    },
+    {
+      "id": 2071452224,
+      "name": "Take Me Hand",
+      "artists": [
+        "DAISHI DANCE",
+        "Cécile Corbel"
+      ],
+      "artist": "DAISHI DANCE / Cécile Corbel",
+      "album": "Take Me Hand",
+      "duration_ms": 259480,
+      "apple": {}
+    },
+    {
+      "id": 5238992,
+      "name": "偏爱",
+      "artists": [
+        "张芸京"
+      ],
+      "artist": "张芸京",
+      "album": "爱情部落格 情歌精选辑",
+      "duration_ms": 213200,
+      "apple": {}
+    },
+    {
+      "id": 1435828582,
+      "name": "Empty Love (feat. Kid Princess)",
+      "artists": [
+        "Lulleaux",
+        "Kid Princess"
+      ],
+      "artist": "Lulleaux / Kid Princess",
+      "album": "Empty Love (feat. Kid Princess)",
+      "duration_ms": 170314,
+      "apple": {}
+    }
+  ]
+}
