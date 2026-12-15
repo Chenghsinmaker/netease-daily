@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-15",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 2606899244,
+      "name": "Love Supreme (feat. Reinaria)",
+      "artists": [
+        "Uyama Hiroto",
+        "Reinaria"
+      ],
+      "artist": "Uyama Hiroto / Reinaria",
+      "album": "Breath of Love",
+      "duration_ms": 244539,
+      "apple": {}
+    },
+    {
+      "id": 22724414,
+      "name": "すべてが冬の色",
+      "artists": [
+        "原みどり"
+      ],
+      "artist": "原みどり",
+      "album": "MiDo",
+      "duration_ms": 329386,
+      "apple": {}
+    },
+    {
+      "id": 290147,
+      "name": "游来游去",
+      "artists": [
+        "孙悦"
+      ],
+      "artist": "孙悦",
+      "album": "幸福沙漏",
+      "duration_ms": 254480,
+      "apple": {}
+    },
+    {
+      "id": 5249465,
+      "name": "失乐园",
+      "artists": [
+        "汤旭"
+      ],
+      "artist": "汤旭",
+      "album": "明天的下午茶",
+      "duration_ms": 239751,
+      "apple": {}
+    },
+    {
+      "id": 17570414,
+      "name": "Ode To Solitude",
+      "artists": [
+        "Estatic Fear"
+      ],
+      "artist": "Estatic Fear",
+      "album": "Somnium Obmutum",
+      "duration_ms": 1112000,
+      "apple": {}
+    },
+    {
+      "id": 256910,
+      "name": "倾慕",
+      "artists": [
+        "林忆莲"
+      ],
+      "artist": "林忆莲",
+      "album": "感觉完美",
+      "duration_ms": 307492,
+      "apple": {}
+    },
+    {
+      "id": 1832952,
+      "name": "Nowhere",
+      "artists": [
+        "Parov Stelar"
+      ],
+      "artist": "Parov Stelar",
+      "album": "That Swing",
+      "duration_ms": 223946,
+      "apple": {}
+    },
+    {
+      "id": 1814034149,
+      "name": "Love Is...",
+      "artists": [
+        "POiSON GiRL FRiEND"
+      ],
+      "artist": "POiSON GiRL FRiEND",
+      "album": "Love Me",
+      "duration_ms": 333766,
+      "apple": {}
+    },
+    {
+      "id": 1836481788,
+      "name": "Even Thy Screams Are Silent",
+      "artists": [
+        "Xathrites"
+      ],
+      "artist": "Xathrites",
+      "album": "Even Thy Screams Are Silent",
+      "duration_ms": 308214,
+      "apple": {}
+    },
+    {
+      "id": 343187,
+      "name": "爱不持久",
+      "artists": [
+        "小S"
+      ],
+      "artist": "小S",
+      "album": "变态少女",
+      "duration_ms": 251106,
+      "apple": {}
+    },
+    {
+      "id": 3430819156,
+      "name": "white gummy",
+      "artists": [
+        "Ayleen Valentine"
+      ],
+      "artist": "Ayleen Valentine",
+      "album": "white gummy",
+      "duration_ms": 237068,
+      "apple": {}
+    },
+    {
+      "id": 214347,
+      "name": "爱上一个人",
+      "artists": [
+        "陈慧琳"
+      ],
+      "artist": "陈慧琳",
+      "album": "爱情来了",
+      "duration_ms": 274413,
+      "apple": {}
+    },
+    {
+      "id": 25641657,
+      "name": "给我一段仁爱路",
+      "artists": [
+        "彭羚"
+      ],
+      "artist": "彭羚",
+      "album": "一枝花",
+      "duration_ms": 254722,
+      "apple": {}
+    },
+    {
+      "id": 604844,
+      "name": "愛はどうして",
+      "artists": [
+        "具島直子"
+      ],
+      "artist": "具島直子",
+      "album": "Quiet Emotion",
+      "duration_ms": 296693,
+      "apple": {}
+    },
+    {
+      "id": 208993,
+      "name": "透明对白",
+      "artists": [
+        "曹方"
+      ],
+      "artist": "曹方",
+      "album": "黑色香水",
+      "duration_ms": 235933,
+      "apple": {}
+    },
+    {
+      "id": 3462128953,
+      "name": "Fading Genesis",
+      "artists": [
+        "DeadTrees"
+      ],
+      "artist": "DeadTrees",
+      "album": "Decaying As Ever · Forgotten As Ever",
+      "duration_ms": 366153,
+      "apple": {}
+    },
+    {
+      "id": 284720,
+      "name": "Edge Of Dream",
+      "artists": [
+        "齐豫"
+      ],
+      "artist": "齐豫",
+      "album": "C'est La Vie",
+      "duration_ms": 272413,
+      "apple": {}
+    },
+    {
+      "id": 316729,
+      "name": "ㄛㄛ",
+      "artists": [
+        "伊能静"
+      ],
+      "artist": "伊能静",
+      "album": "关不住",
+      "duration_ms": 287773,
+      "apple": {}
+    },
+    {
+      "id": 256908,
+      "name": "夜游",
+      "artists": [
+        "李心洁"
+      ],
+      "artist": "李心洁",
+      "album": "裙摆摇摇",
+      "duration_ms": 205426,
+      "apple": {}
+    },
+    {
+      "id": 259810,
+      "name": "不怕付出",
+      "artists": [
+        "蓝心湄"
+      ],
+      "artist": "蓝心湄",
+      "album": "你开心了湄？",
+      "duration_ms": 279160,
+      "apple": {}
+    },
+    {
+      "id": 67421,
+      "name": "漩涡",
+      "artists": [
+        "陈辉阳"
+      ],
+      "artist": "陈辉阳",
+      "album": "Demo Collection Volume 1 Favorites",
+      "duration_ms": 180026,
+      "apple": {}
+    },
+    {
+      "id": 3993781,
+      "name": "Cang Ding",
+      "artists": [
+        "Celestial"
+      ],
+      "artist": "Celestial",
+      "album": "Spirit House",
+      "duration_ms": 290506,
+      "apple": {}
+    },
+    {
+      "id": 1386735058,
+      "name": "Nites Like This",
+      "artists": [
+        "Choir Boy"
+      ],
+      "artist": "Choir Boy",
+      "album": "Nites Like This",
+      "duration_ms": 343231,
+      "apple": {}
+    },
+    {
+      "id": 315927,
+      "name": "一个人旅行",
+      "artists": [
+        "袁泉"
+      ],
+      "artist": "袁泉",
+      "album": "Short Stay 冲绳",
+      "duration_ms": 266520,
+      "apple": {}
+    },
+    {
+      "id": 2161090881,
+      "name": "Present Tense Jonny, Thom & a CR78",
+      "artists": [
+        "Radiohead"
+      ],
+      "artist": "Radiohead",
+      "album": "Present Tense",
+      "duration_ms": 313400,
+      "apple": {}
+    },
+    {
+      "id": 21965627,
+      "name": "Evil Seeds",
+      "artists": [
+        "The Raveonettes"
+      ],
+      "artist": "The Raveonettes",
+      "album": "Raven in the Grave",
+      "duration_ms": 257480,
+      "apple": {}
+    },
+    {
+      "id": 2097507427,
+      "name": "streetlight",
+      "artists": [
+        "Sadness"
+      ],
+      "artist": "Sadness",
+      "album": "springnight moment",
+      "duration_ms": 880953,
+      "apple": {}
+    },
+    {
+      "id": 3382180136,
+      "name": "The Pause",
+      "artists": [
+        "罗诗粟"
+      ],
+      "artist": "罗诗粟",
+      "album": "Between the Beats",
+      "duration_ms": 283865,
+      "apple": {}
+    },
+    {
+      "id": 553080,
+      "name": "No one else",
+      "artists": [
+        "柿原朱美"
+      ],
+      "artist": "柿原朱美",
+      "album": "AK TRILOGY",
+      "duration_ms": 278440,
+      "apple": {}
+    },
+    {
+      "id": 327134,
+      "name": "偶遇",
+      "artists": [
+        "周迅"
+      ],
+      "artist": "周迅",
+      "album": "偶遇",
+      "duration_ms": 194306,
+      "apple": {}
+    }
+  ]
+}
