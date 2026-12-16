@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-17",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 501251,
+      "name": "Moving On",
+      "artists": [
+        "坂本龍一"
+      ],
+      "artist": "坂本龍一",
+      "album": "Sweet Revenge",
+      "duration_ms": 341293,
+      "apple": {}
+    },
+    {
+      "id": 306733,
+      "name": "Falling",
+      "artists": [
+        "许美静"
+      ],
+      "artist": "许美静",
+      "album": "静电",
+      "duration_ms": 248080,
+      "apple": {}
+    },
+    {
+      "id": 293609,
+      "name": "失去",
+      "artists": [
+        "同恩"
+      ],
+      "artist": "同恩",
+      "album": "做自己 Be Myself",
+      "duration_ms": 299560,
+      "apple": {}
+    },
+    {
+      "id": 209226,
+      "name": "Day & Night",
+      "artists": [
+        "蔡健雅"
+      ],
+      "artist": "蔡健雅",
+      "album": "I Do Believe",
+      "duration_ms": 252800,
+      "apple": {}
+    },
+    {
+      "id": 22709338,
+      "name": "ファースト・スノウ",
+      "artists": [
+        "陣内大蔵"
+      ],
+      "artist": "陣内大蔵",
+      "album": "コンプリートアルバム",
+      "duration_ms": 317533,
+      "apple": {}
+    },
+    {
+      "id": 3456666452,
+      "name": "You'll See_XX",
+      "artists": [
+        "Tizzy Bac"
+      ],
+      "artist": "Tizzy Bac",
+      "album": "You'll See_XX",
+      "duration_ms": 308930,
+      "apple": {}
+    },
+    {
+      "id": 18847052,
+      "name": "Talullah",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "artist": "Jamiroquai",
+      "album": "Dynamite",
+      "duration_ms": 362115,
+      "apple": {}
+    },
+    {
+      "id": 390580,
+      "name": "做爱做的事",
+      "artists": [
+        "与非门"
+      ],
+      "artist": "与非门",
+      "album": "01",
+      "duration_ms": 276000,
+      "apple": {}
+    },
+    {
+      "id": 3317628220,
+      "name": "我想要的只有我能够",
+      "artists": [
+        "温格华生"
+      ],
+      "artist": "温格华生",
+      "album": "我想要的只有我能够",
+      "duration_ms": 310964,
+      "apple": {}
+    },
+    {
+      "id": 2715044725,
+      "name": "幸福の培養",
+      "artists": [
+        "kinoue64"
+      ],
+      "artist": "kinoue64",
+      "album": "幸福の培養",
+      "duration_ms": 175714,
+      "apple": {}
+    },
+    {
+      "id": 2165889860,
+      "name": "It takes some time (feat. 赵宇)",
+      "artists": [
+        "磊落"
+      ],
+      "artist": "磊落",
+      "album": "It takes some time",
+      "duration_ms": 397550,
+      "apple": {}
+    },
+    {
+      "id": 3454208976,
+      "name": "blocking a scene you can't remember",
+      "artists": [
+        "PISS"
+      ],
+      "artist": "PISS",
+      "album": "you made me / skin on linen",
+      "duration_ms": 289262,
+      "apple": {}
+    },
+    {
+      "id": 2092281819,
+      "name": "Ancora, ancora, ancora (Extended Version) [Mark Ronson Remix]",
+      "artists": [
+        "Mina"
+      ],
+      "artist": "Mina",
+      "album": "Ancora, ancora, ancora (Mark Ronson Remix)",
+      "duration_ms": 345143,
+      "apple": {}
+    },
+    {
+      "id": 297776,
+      "name": "一颗灰尘",
+      "artists": [
+        "魏如萱"
+      ],
+      "artist": "魏如萱",
+      "album": "优雅的刺猬",
+      "duration_ms": 300048,
+      "apple": {}
+    },
+    {
+      "id": 3413659448,
+      "name": "フラメンコ（デモ）",
+      "artists": [
+        "betcover!!"
+      ],
+      "artist": "betcover!!",
+      "album": "フラメンコ（デモ）",
+      "duration_ms": 278662,
+      "apple": {}
+    },
+    {
+      "id": 209254,
+      "name": "静静的生活",
+      "artists": [
+        "陈绮贞"
+      ],
+      "artist": "陈绮贞",
+      "album": "华丽的冒险",
+      "duration_ms": 216373,
+      "apple": {}
+    },
+    {
+      "id": 5236297,
+      "name": "黑夜尽头",
+      "artists": [
+        "黄立行"
+      ],
+      "artist": "黄立行",
+      "album": "爱恨一百年",
+      "duration_ms": 218666,
+      "apple": {}
+    },
+    {
+      "id": 230067,
+      "name": "蛤",
+      "artists": [
+        "范晓萱"
+      ],
+      "artist": "范晓萱",
+      "album": "还有别的办法吗",
+      "duration_ms": 216947,
+      "apple": {}
+    },
+    {
+      "id": 5199722,
+      "name": "Mary's Theme",
+      "artists": [
+        "Stelvio Cipriani"
+      ],
+      "artist": "Stelvio Cipriani",
+      "album": "Easy Tempo Vol. 10: ...End Titles",
+      "duration_ms": 128522,
+      "apple": {}
+    },
+    {
+      "id": 3380588155,
+      "name": "秋千",
+      "artists": [
+        "汪川"
+      ],
+      "artist": "汪川",
+      "album": "天使音乐",
+      "duration_ms": 242000,
+      "apple": {}
+    },
+    {
+      "id": 3433398325,
+      "name": "害羞的侵略",
+      "artists": [
+        "曾轶可"
+      ],
+      "artist": "曾轶可",
+      "album": "害羞的侵略 / SHY ATTACK",
+      "duration_ms": 229640,
+      "apple": {}
+    },
+    {
+      "id": 5179680,
+      "name": "I'amour [Loungematic Mix]",
+      "artists": [
+        "Various Artists"
+      ],
+      "artist": "Various Artists",
+      "album": "Dubai Chill Lounge Vol. 2",
+      "duration_ms": 306119,
+      "apple": {}
+    },
+    {
+      "id": 318102,
+      "name": "牛仔裤日记",
+      "artists": [
+        "宇珩"
+      ],
+      "artist": "宇珩",
+      "album": "從這裏到那裏",
+      "duration_ms": 224449,
+      "apple": {}
+    },
+    {
+      "id": 343286,
+      "name": "女扮男生",
+      "artists": [
+        "at17"
+      ],
+      "artist": "at17",
+      "album": "Kiss Kiss Kiss",
+      "duration_ms": 199906,
+      "apple": {}
+    },
+    {
+      "id": 22716607,
+      "name": "And it's so beautiful (feat. Kitty Brown)",
+      "artists": [
+        "James Shimoji",
+        "Kitty Brown"
+      ],
+      "artist": "James Shimoji / Kitty Brown",
+      "album": "REDLINE Original Soundtrack",
+      "duration_ms": 289826,
+      "apple": {}
+    },
+    {
+      "id": 277134,
+      "name": "薄荷",
+      "artists": [
+        "莫文蔚"
+      ],
+      "artist": "莫文蔚",
+      "album": "如果没有你",
+      "duration_ms": 248600,
+      "apple": {}
+    },
+    {
+      "id": 210916,
+      "name": "静夜星空",
+      "artists": [
+        "蔡琴"
+      ],
+      "artist": "蔡琴",
+      "album": "机遇.淡水小镇原声带",
+      "duration_ms": 270054,
+      "apple": {}
+    },
+    {
+      "id": 2735413907,
+      "name": "Real Life",
+      "artists": [
+        "ear"
+      ],
+      "artist": "ear",
+      "album": "The Most Dear and The Future",
+      "duration_ms": 139584,
+      "apple": {}
+    },
+    {
+      "id": 3381014377,
+      "name": "how do i feel / am i enough",
+      "artists": [
+        "loser_theorem"
+      ],
+      "artist": "loser_theorem",
+      "album": "how do i feel / am i enough",
+      "duration_ms": 247913,
+      "apple": {}
+    },
+    {
+      "id": 2685998505,
+      "name": "You got time and I got money",
+      "artists": [
+        "Smerz"
+      ],
+      "artist": "Smerz",
+      "album": "Big city life",
+      "duration_ms": 271583,
+      "apple": {}
+    }
+  ]
+}
