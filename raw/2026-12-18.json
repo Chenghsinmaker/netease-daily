@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-18",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 2142257890,
+      "name": "Misanthrope",
+      "artists": [
+        "Blade and Bath"
+      ],
+      "artist": "Blade and Bath",
+      "album": "Rotten in Loneliness",
+      "duration_ms": 368004,
+      "apple": {}
+    },
+    {
+      "id": 256432,
+      "name": "不要你离去",
+      "artists": [
+        "刘沁"
+      ],
+      "artist": "刘沁",
+      "album": "青睐",
+      "duration_ms": 262733,
+      "apple": {}
+    },
+    {
+      "id": 307619,
+      "name": "长话短说",
+      "artists": [
+        "萧亚轩"
+      ],
+      "artist": "萧亚轩",
+      "album": "明天",
+      "duration_ms": 260533,
+      "apple": {}
+    },
+    {
+      "id": 26066727,
+      "name": "Please Don't  Leave Me",
+      "artists": [
+        "Pretty Maids"
+      ],
+      "artist": "Pretty Maids",
+      "album": "Screamin' Live (Jap. Ed.)",
+      "duration_ms": 406372,
+      "apple": {}
+    },
+    {
+      "id": 680551,
+      "name": "月に濡れたふたり",
+      "artists": [
+        "安全地帯"
+      ],
+      "artist": "安全地帯",
+      "album": "THE VERY BEST of 安全地帯",
+      "duration_ms": 282373,
+      "apple": {}
+    },
+    {
+      "id": 28107091,
+      "name": "The Faintest Sign",
+      "artists": [
+        "藤原ヒロシ"
+      ],
+      "artist": "藤原ヒロシ",
+      "album": "NOTHING MUCH BETTER TO DO",
+      "duration_ms": 384291,
+      "apple": {}
+    },
+    {
+      "id": 247823,
+      "name": "比天空还远的季节",
+      "artists": [
+        "金海心"
+      ],
+      "artist": "金海心",
+      "album": "独立日",
+      "duration_ms": 276840,
+      "apple": {}
+    },
+    {
+      "id": 186471,
+      "name": "枕头",
+      "artists": [
+        "张国荣"
+      ],
+      "artist": "张国荣",
+      "album": "I Am What I Am",
+      "duration_ms": 253746,
+      "apple": {}
+    },
+    {
+      "id": 33252496,
+      "name": "Heart To Change Feat Kerrie Hoskins (Claes Rosen Lounge Mix)",
+      "artists": [
+        "Mr Groove"
+      ],
+      "artist": "Mr Groove",
+      "album": "Chillout Paradise Volume 012",
+      "duration_ms": 275419,
+      "apple": {}
+    },
+    {
+      "id": 29127064,
+      "name": "Room",
+      "artists": [
+        "REDЯUM"
+      ],
+      "artist": "REDЯUM",
+      "album": "Cinematic Sound Foundation",
+      "duration_ms": 325000,
+      "apple": {}
+    },
+    {
+      "id": 33920130,
+      "name": "达尔初任 Patron saint",
+      "artists": [
+        "灵与地"
+      ],
+      "artist": "灵与地",
+      "album": "鲜卑山天籁",
+      "duration_ms": 300506,
+      "apple": {}
+    },
+    {
+      "id": 191333,
+      "name": "The Big Finale",
+      "artists": [
+        "Angela Harry"
+      ],
+      "artist": "Angela Harry",
+      "album": "潜流",
+      "duration_ms": 302080,
+      "apple": {}
+    },
+    {
+      "id": 2097762668,
+      "name": "From day to day",
+      "artists": [
+        "Fayzz"
+      ],
+      "artist": "Fayzz",
+      "album": "Days Gone",
+      "duration_ms": 297394,
+      "apple": {}
+    },
+    {
+      "id": 306553,
+      "name": "没落贵族",
+      "artists": [
+        "许哲珮"
+      ],
+      "artist": "许哲珮",
+      "album": "雪人",
+      "duration_ms": 329773,
+      "apple": {}
+    },
+    {
+      "id": 866183,
+      "name": "Tears",
+      "artists": [
+        "X JAPAN"
+      ],
+      "artist": "X JAPAN",
+      "album": "DAHLIA",
+      "duration_ms": 627973,
+      "apple": {}
+    },
+    {
+      "id": 22716669,
+      "name": "Drain Re:act mix (English)",
+      "artists": [
+        "ELECTROCUTICA",
+        "ルシュカ"
+      ],
+      "artist": "ELECTROCUTICA / ルシュカ",
+      "album": "Hysteresis",
+      "duration_ms": 400946,
+      "apple": {}
+    },
+    {
+      "id": 2697014014,
+      "name": "no one look",
+      "artists": [
+        "Melancholy Club"
+      ],
+      "artist": "Melancholy Club",
+      "album": "thank god for you",
+      "duration_ms": 251855,
+      "apple": {}
+    },
+    {
+      "id": 41666479,
+      "name": "東京ワルツ",
+      "artists": [
+        "ホテルニュートーキョー"
+      ],
+      "artist": "ホテルニュートーキョー",
+      "album": "ガウディの憂鬱",
+      "duration_ms": 392066,
+      "apple": {}
+    },
+    {
+      "id": 3742477,
+      "name": "All Along the Watchtower",
+      "artists": [
+        "Träd, Gräs och Stenar"
+      ],
+      "artist": "Träd, Gräs och Stenar",
+      "album": "Träd, Gräs Och Stenar",
+      "duration_ms": 496306,
+      "apple": {}
+    },
+    {
+      "id": 3312417741,
+      "name": "The Mocking Stars",
+      "artists": [
+        "LAUSSE THE CAT"
+      ],
+      "artist": "LAUSSE THE CAT",
+      "album": "The Mocking Stars",
+      "duration_ms": 645800,
+      "apple": {}
+    },
+    {
+      "id": 2692249795,
+      "name": "Restless Heart",
+      "artists": [
+        "Sun City"
+      ],
+      "artist": "Sun City",
+      "album": "Restless Heart",
+      "duration_ms": 238000,
+      "apple": {}
+    },
+    {
+      "id": 3429475293,
+      "name": "thank you, music!",
+      "artists": [
+        "AKRIILA"
+      ],
+      "artist": "AKRIILA",
+      "album": "lucy miró al mundo y notó que está girando",
+      "duration_ms": 216133,
+      "apple": {}
+    },
+    {
+      "id": 2059623641,
+      "name": "因为你是部分的我自己",
+      "artists": [
+        "鱼千"
+      ],
+      "artist": "鱼千",
+      "album": "别搞文艺",
+      "duration_ms": 227647,
+      "apple": {}
+    },
+    {
+      "id": 303370,
+      "name": "舞蝶",
+      "artists": [
+        "王思思"
+      ],
+      "artist": "王思思",
+      "album": "花心思",
+      "duration_ms": 271480,
+      "apple": {}
+    },
+    {
+      "id": 5168315,
+      "name": "soul 2 sell",
+      "artists": [
+        "Kosta Rodrigez feat.Denise"
+      ],
+      "artist": "Kosta Rodrigez feat.Denise",
+      "album": "Ichill with U",
+      "duration_ms": 317811,
+      "apple": {}
+    },
+    {
+      "id": 238555,
+      "name": "于是",
+      "artists": [
+        "何欣穗"
+      ],
+      "artist": "何欣穗",
+      "album": "她的。发光摇摆",
+      "duration_ms": 289924,
+      "apple": {}
+    },
+    {
+      "id": 1323304551,
+      "name": "A148",
+      "artists": [
+        "The Shanghai Restoration Project"
+      ],
+      "artist": "The Shanghai Restoration Project",
+      "album": "A148",
+      "duration_ms": 251162,
+      "apple": {}
+    },
+    {
+      "id": 2106121995,
+      "name": "喜宴",
+      "artists": [
+        "Aliosha"
+      ],
+      "artist": "Aliosha",
+      "album": "The Wedding Banquet",
+      "duration_ms": 290271,
+      "apple": {}
+    },
+    {
+      "id": 3367742956,
+      "name": "Whiskey Under Sunset",
+      "artists": [
+        "Allisonnnnn."
+      ],
+      "artist": "Allisonnnnn.",
+      "album": "Whiskey Under Sunset",
+      "duration_ms": 297115,
+      "apple": {}
+    },
+    {
+      "id": 1952521002,
+      "name": "借酒",
+      "artists": [
+        "聲無哀樂SWAL"
+      ],
+      "artist": "聲無哀樂SWAL",
+      "album": "聲無·哀樂",
+      "duration_ms": 340970,
+      "apple": {}
+    }
+  ]
+}
