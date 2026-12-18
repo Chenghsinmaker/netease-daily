@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-19",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 19383057,
+      "name": "Here's Where the Story Ends",
+      "artists": [
+        "The Sundays"
+      ],
+      "artist": "The Sundays",
+      "album": "Reading Writing And Arithmetic",
+      "duration_ms": 230040,
+      "apple": {}
+    },
+    {
+      "id": 298689,
+      "name": "Never Gonna Let Me Cry",
+      "artists": [
+        "汪佩蓉"
+      ],
+      "artist": "汪佩蓉",
+      "album": "It's You",
+      "duration_ms": 248466,
+      "apple": {}
+    },
+    {
+      "id": 111790,
+      "name": "流浪狗",
+      "artists": [
+        "李泉"
+      ],
+      "artist": "李泉",
+      "album": "2046",
+      "duration_ms": 269440,
+      "apple": {}
+    },
+    {
+      "id": 212539,
+      "name": "你若是爱我请你说出口",
+      "artists": [
+        "陈冠蒨"
+      ],
+      "artist": "陈冠蒨",
+      "album": "关于爱的二三事",
+      "duration_ms": 337385,
+      "apple": {}
+    },
+    {
+      "id": 1822961708,
+      "name": "FACT 2",
+      "artists": [
+        "POiSON GiRL FRiEND"
+      ],
+      "artist": "POiSON GiRL FRiEND",
+      "album": "MELTING MOMENT",
+      "duration_ms": 281766,
+      "apple": {}
+    },
+    {
+      "id": 195586,
+      "name": "夜消沉",
+      "artists": [
+        "张立基"
+      ],
+      "artist": "张立基",
+      "album": "I'll Never Forget You",
+      "duration_ms": 319576,
+      "apple": {}
+    },
+    {
+      "id": 452620651,
+      "name": "12月の街",
+      "artists": [
+        "具島直子"
+      ],
+      "artist": "具島直子",
+      "album": "mellow medicine",
+      "duration_ms": 305580,
+      "apple": {}
+    },
+    {
+      "id": 2660498909,
+      "name": "透明对白 2024 Version",
+      "artists": [
+        "曹方"
+      ],
+      "artist": "曹方",
+      "album": "黑色香水二十年·新歌+精选辑",
+      "duration_ms": 258281,
+      "apple": {}
+    },
+    {
+      "id": 4877939,
+      "name": "明明",
+      "artists": [
+        "林忆莲"
+      ],
+      "artist": "林忆莲",
+      "album": "游园惊梦 电影原声带",
+      "duration_ms": 310204,
+      "apple": {}
+    },
+    {
+      "id": 327138,
+      "name": "什么都不要",
+      "artists": [
+        "周迅"
+      ],
+      "artist": "周迅",
+      "album": "偶遇",
+      "duration_ms": 263680,
+      "apple": {}
+    },
+    {
+      "id": 3436319219,
+      "name": "上海情歌",
+      "artists": [
+        "曾轶可"
+      ],
+      "artist": "曾轶可",
+      "album": "害羞的侵略 / SHY ATTACK",
+      "duration_ms": 226466,
+      "apple": {}
+    },
+    {
+      "id": 3416886015,
+      "name": "Formentera Lady (Elemental Mix)",
+      "artists": [
+        "King Crimson"
+      ],
+      "artist": "King Crimson",
+      "album": "Islands (2026 David Singleton Elemental Mixes)",
+      "duration_ms": 615966,
+      "apple": {}
+    },
+    {
+      "id": 17124969,
+      "name": "Serpentskirt",
+      "artists": [
+        "Cocteau Twins",
+        "王菲"
+      ],
+      "artist": "Cocteau Twins / 王菲",
+      "album": "Milk & Kisses",
+      "duration_ms": 237573,
+      "apple": {}
+    },
+    {
+      "id": 3470923559,
+      "name": "田纳西恰恰 (Remastered 2026)",
+      "artists": [
+        "Tizzy Bac"
+      ],
+      "artist": "Tizzy Bac",
+      "album": "我想你会变成这样都是我害的(20th Anniversary Remaster)",
+      "duration_ms": 301386,
+      "apple": {}
+    },
+    {
+      "id": 21878826,
+      "name": "Let's Go Out Tonight",
+      "artists": [
+        "The Blue Nile"
+      ],
+      "artist": "The Blue Nile",
+      "album": "Hats",
+      "duration_ms": 321706,
+      "apple": {}
+    },
+    {
+      "id": 230369,
+      "name": "消失",
+      "artists": [
+        "范晓萱"
+      ],
+      "artist": "范晓萱",
+      "album": "纯挚年代",
+      "duration_ms": 279200,
+      "apple": {}
+    },
+    {
+      "id": 316795,
+      "name": "河岸",
+      "artists": [
+        "伊能静"
+      ],
+      "artist": "伊能静",
+      "album": "我很勇敢",
+      "duration_ms": 311293,
+      "apple": {}
+    },
+    {
+      "id": 33207607,
+      "name": "两人雨天",
+      "artists": [
+        "宇宙人"
+      ],
+      "artist": "宇宙人",
+      "album": "一万小时",
+      "duration_ms": 286440,
+      "apple": {}
+    },
+    {
+      "id": 355501,
+      "name": "Every Word",
+      "artists": [
+        "Frandé"
+      ],
+      "artist": "Frandé",
+      "album": "受宠若惊",
+      "duration_ms": 264053,
+      "apple": {}
+    },
+    {
+      "id": 29453185,
+      "name": "A View to a Kill",
+      "artists": [
+        "L'Impératrice"
+      ],
+      "artist": "L'Impératrice",
+      "album": "Sonate Pacifique",
+      "duration_ms": 313456,
+      "apple": {}
+    },
+    {
+      "id": 223939,
+      "name": "躲在夜里",
+      "artists": [
+        "戴佩妮"
+      ],
+      "artist": "戴佩妮",
+      "album": "No Penn, No Gain",
+      "duration_ms": 248066,
+      "apple": {}
+    },
+    {
+      "id": 277121,
+      "name": "一个人睡",
+      "artists": [
+        "莫文蔚"
+      ],
+      "artist": "莫文蔚",
+      "album": "如果没有你",
+      "duration_ms": 250626,
+      "apple": {}
+    },
+    {
+      "id": 210515,
+      "name": "暗舞",
+      "artists": [
+        "陈小霞"
+      ],
+      "artist": "陈小霞",
+      "album": "哈雷妈妈",
+      "duration_ms": 278866,
+      "apple": {}
+    },
+    {
+      "id": 209245,
+      "name": "Self",
+      "artists": [
+        "陈绮贞"
+      ],
+      "artist": "陈绮贞",
+      "album": "华丽的冒险",
+      "duration_ms": 306866,
+      "apple": {}
+    },
+    {
+      "id": 1803548074,
+      "name": "We Go On",
+      "artists": [
+        "The Avalanches",
+        "Cola Boyy",
+        "Mick Jones"
+      ],
+      "artist": "The Avalanches / Cola Boyy / Mick Jones",
+      "album": "We Will Always Love You",
+      "duration_ms": 241746,
+      "apple": {}
+    },
+    {
+      "id": 553859611,
+      "name": "Dusties n' 808s",
+      "artists": [
+        "Soul Keita"
+      ],
+      "artist": "Soul Keita",
+      "album": "Inès",
+      "duration_ms": 330814,
+      "apple": {}
+    },
+    {
+      "id": 116340,
+      "name": "最后一支舞",
+      "artists": [
+        "梁朝伟"
+      ],
+      "artist": "梁朝伟",
+      "album": "风沙",
+      "duration_ms": 259092,
+      "apple": {}
+    },
+    {
+      "id": 2006965434,
+      "name": "Something In The Past",
+      "artists": [
+        "Soul Purpose"
+      ],
+      "artist": "Soul Purpose",
+      "album": "Something In The Past",
+      "duration_ms": 412290,
+      "apple": {}
+    },
+    {
+      "id": 297616,
+      "name": "爱你Mon Cheri",
+      "artists": [
+        "王筝"
+      ],
+      "artist": "王筝",
+      "album": "我们都是好孩子",
+      "duration_ms": 271720,
+      "apple": {}
+    },
+    {
+      "id": 256198,
+      "name": "没结果之后",
+      "artists": [
+        "林忆莲"
+      ],
+      "artist": "林忆莲",
+      "album": "本色 S/L",
+      "duration_ms": 269492,
+      "apple": {}
+    }
+  ]
+}
