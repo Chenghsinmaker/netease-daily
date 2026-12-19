@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-20",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 2142258848,
+      "name": "How to Enjoy Life?",
+      "artists": [
+        "Blade and Bath"
+      ],
+      "artist": "Blade and Bath",
+      "album": "Rotten in Loneliness",
+      "duration_ms": 337515,
+      "apple": {}
+    },
+    {
+      "id": 1985421912,
+      "name": "偷走 - Cook the Vibe Version",
+      "artists": [
+        "国蛋"
+      ],
+      "artist": "国蛋",
+      "album": "颜社煮场秀: 国蛋 Live at Everywhere burger club",
+      "duration_ms": 610726,
+      "apple": {}
+    },
+    {
+      "id": 260268,
+      "name": "When Two Are In Love",
+      "artists": [
+        "蓝心湄"
+      ],
+      "artist": "蓝心湄",
+      "album": "Something in my eyes",
+      "duration_ms": 327626,
+      "apple": {}
+    },
+    {
+      "id": 306555,
+      "name": "Ice Hotel",
+      "artists": [
+        "许哲珮"
+      ],
+      "artist": "许哲珮",
+      "album": "雪人",
+      "duration_ms": 267173,
+      "apple": {}
+    },
+    {
+      "id": 28768758,
+      "name": "Reflektionen",
+      "artists": [
+        "Träumen von Aurora"
+      ],
+      "artist": "Träumen von Aurora",
+      "album": "Sehnsuchts Wogen",
+      "duration_ms": 725000,
+      "apple": {}
+    },
+    {
+      "id": 3355944306,
+      "name": "認命（剧集《銀樓金粉》主题曲）",
+      "artists": [
+        "王菀之",
+        "薛家燕"
+      ],
+      "artist": "王菀之 / 薛家燕",
+      "album": "認命（剧集《銀樓金粉》主题曲）",
+      "duration_ms": 227706,
+      "apple": {}
+    },
+    {
+      "id": 209324,
+      "name": "肥胖者悲哀",
+      "artists": [
+        "陈珊妮"
+      ],
+      "artist": "陈珊妮",
+      "album": "我从来不是幽默的女生",
+      "duration_ms": 245992,
+      "apple": {}
+    },
+    {
+      "id": 27591560,
+      "name": "Veux Tu Danser?",
+      "artists": [
+        "Gris"
+      ],
+      "artist": "Gris",
+      "album": "Il Était une Forêt...",
+      "duration_ms": 568453,
+      "apple": {}
+    },
+    {
+      "id": 1336871699,
+      "name": "Ballade Auf Den Tod",
+      "artists": [
+        "Ellende"
+      ],
+      "artist": "Ellende",
+      "album": "Todbringer",
+      "duration_ms": 465546,
+      "apple": {}
+    },
+    {
+      "id": 27483187,
+      "name": "翻风",
+      "artists": [
+        "彭羚"
+      ],
+      "artist": "彭羚",
+      "album": "要多美丽有多美丽",
+      "duration_ms": 212600,
+      "apple": {}
+    },
+    {
+      "id": 211030,
+      "name": "入戏太深",
+      "artists": [
+        "陈洁仪"
+      ],
+      "artist": "陈洁仪",
+      "album": "入戏太深",
+      "duration_ms": 297960,
+      "apple": {}
+    },
+    {
+      "id": 26260384,
+      "name": "恐るべき大人達",
+      "artists": [
+        "東京事変"
+      ],
+      "artist": "東京事変",
+      "album": "Hard Disk",
+      "duration_ms": 279000,
+      "apple": {}
+    },
+    {
+      "id": 2703033579,
+      "name": "轻轻的",
+      "artists": [
+        "方格毛毯"
+      ],
+      "artist": "方格毛毯",
+      "album": "心之果实",
+      "duration_ms": 255512,
+      "apple": {}
+    },
+    {
+      "id": 247881,
+      "name": "情窦初开",
+      "artists": [
+        "金海心"
+      ],
+      "artist": "金海心",
+      "album": "把耳朵叫醒",
+      "duration_ms": 261773,
+      "apple": {}
+    },
+    {
+      "id": 2097762669,
+      "name": "永恒的奥古斯都",
+      "artists": [
+        "Fayzz"
+      ],
+      "artist": "Fayzz",
+      "album": "Days Gone",
+      "duration_ms": 301846,
+      "apple": {}
+    },
+    {
+      "id": 17319388,
+      "name": "Soundtrack 4 2 Lovers",
+      "artists": [
+        "Mansun"
+      ],
+      "artist": "Mansun",
+      "album": "Little Kix",
+      "duration_ms": 251733,
+      "apple": {}
+    },
+    {
+      "id": 17598892,
+      "name": "Fool If You Think It's Over",
+      "artists": [
+        "Elkie Brooks"
+      ],
+      "artist": "Elkie Brooks",
+      "album": "Pearls",
+      "duration_ms": 297546,
+      "apple": {}
+    },
+    {
+      "id": 22818162,
+      "name": "Sunday Park",
+      "artists": [
+        "YEN TOWN BAND",
+        "Chara"
+      ],
+      "artist": "YEN TOWN BAND / Chara",
+      "album": "MONTAGE",
+      "duration_ms": 257665,
+      "apple": {}
+    },
+    {
+      "id": 1860576938,
+      "name": "Pierrot Le Fou（狂人皮埃罗）",
+      "artists": [
+        "Jasing Rye"
+      ],
+      "artist": "Jasing Rye",
+      "album": "Pierrot Le Fou（狂人皮埃罗）",
+      "duration_ms": 352135,
+      "apple": {}
+    },
+    {
+      "id": 3315582,
+      "name": "The Streets Is Full of Water",
+      "artists": [
+        "Rekevin"
+      ],
+      "artist": "Rekevin",
+      "album": "Nulukatuk",
+      "duration_ms": 391653,
+      "apple": {}
+    },
+    {
+      "id": 2753028105,
+      "name": "踏浪",
+      "artists": [
+        "DJ小女孩"
+      ],
+      "artist": "DJ小女孩",
+      "album": "节奏的主人",
+      "duration_ms": 257750,
+      "apple": {}
+    },
+    {
+      "id": 18078143,
+      "name": "Harajuku Girls",
+      "artists": [
+        "Gwen Stefani"
+      ],
+      "artist": "Gwen Stefani",
+      "album": "Love Angel Music Baby",
+      "duration_ms": 290520,
+      "apple": {}
+    },
+    {
+      "id": 1993415810,
+      "name": "Hermosa Drive",
+      "artists": [
+        "Hermanos Gutiérrez"
+      ],
+      "artist": "Hermanos Gutiérrez",
+      "album": "El Bueno Y El Malo",
+      "duration_ms": 234038,
+      "apple": {}
+    },
+    {
+      "id": 349511,
+      "name": "不安全感",
+      "artists": [
+        "草蜢"
+      ],
+      "artist": "草蜢",
+      "album": "三人主义",
+      "duration_ms": 315253,
+      "apple": {}
+    },
+    {
+      "id": 2111770693,
+      "name": "Yours Only,",
+      "artists": [
+        "m-flo"
+      ],
+      "artist": "m-flo",
+      "album": "Expo Expo",
+      "duration_ms": 345800,
+      "apple": {}
+    },
+    {
+      "id": 1419652159,
+      "name": "All I Am",
+      "artists": [
+        "Heatwave"
+      ],
+      "artist": "Heatwave",
+      "album": "Candles",
+      "duration_ms": 221332,
+      "apple": {}
+    },
+    {
+      "id": 2654774912,
+      "name": "蓝色雨",
+      "artists": [
+        "温岚"
+      ],
+      "artist": "温岚",
+      "album": "",
+      "duration_ms": 294707,
+      "apple": {}
+    },
+    {
+      "id": 280177,
+      "name": "你是我的人",
+      "artists": [
+        "那英"
+      ],
+      "artist": "那英",
+      "album": "征服",
+      "duration_ms": 348373,
+      "apple": {}
+    },
+    {
+      "id": 176361,
+      "name": "无人知晓的雨丝",
+      "artists": [
+        "游鸿明"
+      ],
+      "artist": "游鸿明",
+      "album": "诗人的眼泪",
+      "duration_ms": 291131,
+      "apple": {}
+    },
+    {
+      "id": 29588595,
+      "name": "Sondia",
+      "artists": [
+        "张盈"
+      ],
+      "artist": "张盈",
+      "album": "Sondia",
+      "duration_ms": 346000,
+      "apple": {}
+    }
+  ]
+}
