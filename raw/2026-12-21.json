@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-21",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 491233831,
+      "name": "I MISS YOU BABE (YES,I DO)",
+      "artists": [
+        "大野雄二"
+      ],
+      "artist": "大野雄二",
+      "album": "「ルパン三世」テーマ・コレクション",
+      "duration_ms": 274625,
+      "apple": {}
+    },
+    {
+      "id": 187764,
+      "name": "若我告诉你其实我爱的只是你",
+      "artists": [
+        "张雨生"
+      ],
+      "artist": "张雨生",
+      "album": "口是心非",
+      "duration_ms": 357493,
+      "apple": {}
+    },
+    {
+      "id": 1378405182,
+      "name": "Say That You Love Me",
+      "artists": [
+        "柿原朱美"
+      ],
+      "artist": "柿原朱美",
+      "album": "AK Trilogy",
+      "duration_ms": 341751,
+      "apple": {}
+    },
+    {
+      "id": 1938328093,
+      "name": "白",
+      "artists": [
+        "Dismal"
+      ],
+      "artist": "Dismal",
+      "album": "遺。白",
+      "duration_ms": 764525,
+      "apple": {}
+    },
+    {
+      "id": 273908,
+      "name": "北京道落雪了",
+      "artists": [
+        "林二汶"
+      ],
+      "artist": "林二汶",
+      "album": "林二汶 Eman Lam",
+      "duration_ms": 286975,
+      "apple": {}
+    },
+    {
+      "id": 284795,
+      "name": "懒洋洋",
+      "artists": [
+        "齐豫"
+      ],
+      "artist": "齐豫",
+      "album": "骆驼‧飞鸟‧鱼",
+      "duration_ms": 273666,
+      "apple": {}
+    },
+    {
+      "id": 17124463,
+      "name": "Lady Fantasy (Medley)",
+      "artists": [
+        "Camel"
+      ],
+      "artist": "Camel",
+      "album": "Mirage",
+      "duration_ms": 763746,
+      "apple": {}
+    },
+    {
+      "id": 22812837,
+      "name": "（愛）という名の誇り",
+      "artists": [
+        "S.E.S."
+      ],
+      "artist": "S.E.S.",
+      "album": "REACH OUT",
+      "duration_ms": 332200,
+      "apple": {}
+    },
+    {
+      "id": 3454503339,
+      "name": "Limerence, Pt. 1",
+      "artists": [
+        "Asthenia"
+      ],
+      "artist": "Asthenia",
+      "album": "Limerence",
+      "duration_ms": 368600,
+      "apple": {}
+    },
+    {
+      "id": 2688055879,
+      "name": "Heathen",
+      "artists": [
+        "Deafheaven"
+      ],
+      "artist": "Deafheaven",
+      "album": "Lonely People With Power",
+      "duration_ms": 302600,
+      "apple": {}
+    },
+    {
+      "id": 1393959986,
+      "name": "Eyeless Winter",
+      "artists": [
+        "Bloodbark"
+      ],
+      "artist": "Bloodbark",
+      "album": "Bonebranches",
+      "duration_ms": 673500,
+      "apple": {}
+    },
+    {
+      "id": 17694062,
+      "name": "Feelings",
+      "artists": [
+        "On Thorns I Lay"
+      ],
+      "artist": "On Thorns I Lay",
+      "album": "Crystal Tears",
+      "duration_ms": 424920,
+      "apple": {}
+    },
+    {
+      "id": 26192668,
+      "name": "Madness",
+      "artists": [
+        "Dreariness"
+      ],
+      "artist": "Dreariness",
+      "album": "My Mind is too Weak to Forget",
+      "duration_ms": 601000,
+      "apple": {}
+    },
+    {
+      "id": 469744462,
+      "name": "Nostalgia",
+      "artists": [
+        "Nocturnal Depression"
+      ],
+      "artist": "Nocturnal Depression",
+      "album": "Deathcade",
+      "duration_ms": 281936,
+      "apple": {}
+    },
+    {
+      "id": 28122251,
+      "name": "In Your Midnight Orchard",
+      "artists": [
+        "Alghazanth"
+      ],
+      "artist": "Alghazanth",
+      "album": "The Three-Faced Pilgrim",
+      "duration_ms": 559203,
+      "apple": {}
+    },
+    {
+      "id": 2744660598,
+      "name": "Forevermore",
+      "artists": [
+        "Lorna Shore"
+      ],
+      "artist": "Lorna Shore",
+      "album": "I Feel The Everblack Festering Within Me",
+      "duration_ms": 587049,
+      "apple": {}
+    },
+    {
+      "id": 25639350,
+      "name": "So Crazy",
+      "artists": [
+        "李玟"
+      ],
+      "artist": "李玟",
+      "album": "最完美 影音典藏精选",
+      "duration_ms": 290076,
+      "apple": {}
+    },
+    {
+      "id": 3337496228,
+      "name": "Firth Of Fifth",
+      "artists": [
+        "Genesis"
+      ],
+      "artist": "Genesis",
+      "album": "Selling England By the Pound",
+      "duration_ms": 574840,
+      "apple": {}
+    },
+    {
+      "id": 191368,
+      "name": "虚拟实境",
+      "artists": [
+        "张亚东"
+      ],
+      "artist": "张亚东",
+      "album": "Ya Tung 同名专辑",
+      "duration_ms": 235493,
+      "apple": {}
+    },
+    {
+      "id": 63630,
+      "name": "宽容",
+      "artists": [
+        "崔健"
+      ],
+      "artist": "崔健",
+      "album": "红旗下的蛋",
+      "duration_ms": 487520,
+      "apple": {}
+    },
+    {
+      "id": 2638945051,
+      "name": "飞咯",
+      "artists": [
+        "窦靖童"
+      ],
+      "artist": "窦靖童",
+      "album": "空中飞人",
+      "duration_ms": 265621,
+      "apple": {}
+    },
+    {
+      "id": 28562142,
+      "name": "War Eternal",
+      "artists": [
+        "Arch Enemy"
+      ],
+      "artist": "Arch Enemy",
+      "album": "War Eternal",
+      "duration_ms": 256348,
+      "apple": {}
+    },
+    {
+      "id": 1354405026,
+      "name": "Eye of Prima",
+      "artists": [
+        "Sadness"
+      ],
+      "artist": "Sadness",
+      "album": "Circle of Veins",
+      "duration_ms": 522396,
+      "apple": {}
+    },
+    {
+      "id": 28367382,
+      "name": "Daft Funk (feat. Mr. Talkbox)",
+      "artists": [
+        "Nathan East",
+        "Mr. Talkbox"
+      ],
+      "artist": "Nathan East / Mr. Talkbox",
+      "album": "Nathan East",
+      "duration_ms": 287159,
+      "apple": {}
+    },
+    {
+      "id": 273971,
+      "name": "难道(原创)",
+      "artists": [
+        "凌澜"
+      ],
+      "artist": "凌澜",
+      "album": "只因有你",
+      "duration_ms": 274886,
+      "apple": {}
+    },
+    {
+      "id": 511426029,
+      "name": "Involuntary Doppelgänger",
+      "artists": [
+        "Archspire"
+      ],
+      "artist": "Archspire",
+      "album": "Relentless Mutation",
+      "duration_ms": 226303,
+      "apple": {}
+    },
+    {
+      "id": 17403547,
+      "name": "The Best Of Times",
+      "artists": [
+        "Dream Theater"
+      ],
+      "artist": "Dream Theater",
+      "album": "Black Clouds & Silver Linings [Special Edition]",
+      "duration_ms": 787866,
+      "apple": {}
+    },
+    {
+      "id": 3436512698,
+      "name": "Joseph",
+      "artists": [
+        "Falling In Reverse",
+        "Corey Taylor",
+        "Serj Tankian"
+      ],
+      "artist": "Falling In Reverse / Corey Taylor / Serj Tankian",
+      "album": "Joseph",
+      "duration_ms": 249359,
+      "apple": {}
+    },
+    {
+      "id": 1439219607,
+      "name": "a rain discretion",
+      "artists": [
+        "Sugar Plant"
+      ],
+      "artist": "Sugar Plant",
+      "album": "dryfruit",
+      "duration_ms": 323493,
+      "apple": {}
+    },
+    {
+      "id": 1908797087,
+      "name": "请君入梦",
+      "artists": [
+        "薛凯琪"
+      ],
+      "artist": "薛凯琪",
+      "album": "请君入梦",
+      "duration_ms": 281250,
+      "apple": {}
+    }
+  ]
+}
