@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-22",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 3439683500,
+      "name": "Flashbacks",
+      "artists": [
+        "Tinashe"
+      ],
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "duration_ms": 163751,
+      "apple": {}
+    },
+    {
+      "id": 303372,
+      "name": "爱恨分离",
+      "artists": [
+        "王思思"
+      ],
+      "artist": "王思思",
+      "album": "花心思",
+      "duration_ms": 294320,
+      "apple": {}
+    },
+    {
+      "id": 256411,
+      "name": "亮点",
+      "artists": [
+        "刘沁"
+      ],
+      "artist": "刘沁",
+      "album": "青睐",
+      "duration_ms": 263426,
+      "apple": {}
+    },
+    {
+      "id": 177275,
+      "name": "想你，醒在0:03",
+      "artists": [
+        "庾澄庆"
+      ],
+      "artist": "庾澄庆",
+      "album": "只有为你",
+      "duration_ms": 232800,
+      "apple": {}
+    },
+    {
+      "id": 523573,
+      "name": "恋の予感",
+      "artists": [
+        "玉置浩二"
+      ],
+      "artist": "玉置浩二",
+      "album": "ワインレッドの心",
+      "duration_ms": 299400,
+      "apple": {}
+    },
+    {
+      "id": 22135290,
+      "name": "La Gata Bajo la Lluvia",
+      "artists": [
+        "Rocío Dúrcal",
+        "Raúl Di Blasio"
+      ],
+      "artist": "Rocío Dúrcal / Raúl Di Blasio",
+      "album": "Amor del Alma",
+      "duration_ms": 299480,
+      "apple": {}
+    },
+    {
+      "id": 376826,
+      "name": "烟花",
+      "artists": [
+        "Swing"
+      ],
+      "artist": "Swing",
+      "album": "Swing",
+      "duration_ms": 215344,
+      "apple": {}
+    },
+    {
+      "id": 2681066824,
+      "name": "Wui229",
+      "artists": [
+        "陳嫺靜"
+      ],
+      "artist": "陳嫺靜",
+      "album": "如果每天都可以 happy happy 谁想要sad:)) - 一起去度假",
+      "duration_ms": 179956,
+      "apple": {}
+    },
+    {
+      "id": 294693,
+      "name": "墨绿的夜",
+      "artists": [
+        "邰肇玫"
+      ],
+      "artist": "邰肇玫",
+      "album": "空白明信片",
+      "duration_ms": 214186,
+      "apple": {}
+    },
+    {
+      "id": 239370,
+      "name": "地图 (Acoustic Version)",
+      "artists": [
+        "黄淑惠"
+      ],
+      "artist": "黄淑惠",
+      "album": "情人日记",
+      "duration_ms": 230746,
+      "apple": {}
+    },
+    {
+      "id": 22683615,
+      "name": "so",
+      "artists": [
+        "advantage Lucy"
+      ],
+      "artist": "advantage Lucy",
+      "album": "Have a Good Journey - the best of advantage Lucy 1996-2000",
+      "duration_ms": 364333,
+      "apple": {}
+    },
+    {
+      "id": 3406125026,
+      "name": "太空人（安溥）",
+      "artists": [
+        "伤心苹果"
+      ],
+      "artist": "伤心苹果",
+      "album": "安溥",
+      "duration_ms": 391233,
+      "apple": {}
+    },
+    {
+      "id": 376493,
+      "name": "鱼在水里哭",
+      "artists": [
+        "深白色二人组"
+      ],
+      "artist": "深白色二人组",
+      "album": "Deep White 首张同名创作专辑",
+      "duration_ms": 285600,
+      "apple": {}
+    },
+    {
+      "id": 3437090454,
+      "name": "Satellite",
+      "artists": [
+        "beabadoobee"
+      ],
+      "artist": "beabadoobee",
+      "album": "Pylon",
+      "duration_ms": 285424,
+      "apple": {}
+    },
+    {
+      "id": 21733802,
+      "name": "Humanity",
+      "artists": [
+        "Scorpions"
+      ],
+      "artist": "Scorpions",
+      "album": "Humanity - Hour I",
+      "duration_ms": 326687,
+      "apple": {}
+    },
+    {
+      "id": 1965739637,
+      "name": "រំពឹង រំពឹង",
+      "artists": [
+        "Ros Sereysothea"
+      ],
+      "artist": "Ros Sereysothea",
+      "album": "រុំពឹង រុំពឹង & រង់ចាំតែបងមួយ",
+      "duration_ms": 264241,
+      "apple": {}
+    },
+    {
+      "id": 4334368,
+      "name": "Luna",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "artist": "The Smashing Pumpkins",
+      "album": "Siamese Dream",
+      "duration_ms": 200066,
+      "apple": {}
+    },
+    {
+      "id": 307086,
+      "name": "此时快乐的代价",
+      "artists": [
+        "许茹芸"
+      ],
+      "artist": "许茹芸",
+      "album": "芸开了",
+      "duration_ms": 284866,
+      "apple": {}
+    },
+    {
+      "id": 28580608,
+      "name": "Мои слёзы",
+      "artists": [
+        "Тати"
+      ],
+      "artist": "Тати",
+      "album": "Tati",
+      "duration_ms": 232000,
+      "apple": {}
+    },
+    {
+      "id": 318100,
+      "name": "继续",
+      "artists": [
+        "宇珩"
+      ],
+      "artist": "宇珩",
+      "album": "從這裏到那裏",
+      "duration_ms": 240489,
+      "apple": {}
+    },
+    {
+      "id": 28946902,
+      "name": "All I've Ever Known",
+      "artists": [
+        "Bahamas"
+      ],
+      "artist": "Bahamas",
+      "album": "Bahamas Is Afie",
+      "duration_ms": 375820,
+      "apple": {}
+    },
+    {
+      "id": 254143,
+      "name": "失忆",
+      "artists": [
+        "梁静茹"
+      ],
+      "artist": "梁静茹",
+      "album": "亲亲",
+      "duration_ms": 249706,
+      "apple": {}
+    },
+    {
+      "id": 3470987312,
+      "name": "你",
+      "artists": [
+        "张蔷"
+      ],
+      "artist": "张蔷",
+      "album": "感觉很棒",
+      "duration_ms": 199262,
+      "apple": {}
+    },
+    {
+      "id": 3447016334,
+      "name": "气泡",
+      "artists": [
+        "依未89"
+      ],
+      "artist": "依未89",
+      "album": "气泡",
+      "duration_ms": 183500,
+      "apple": {}
+    },
+    {
+      "id": 2150323026,
+      "name": "Death Empress",
+      "artists": [
+        "Synestia",
+        "Disembodied Tyrant"
+      ],
+      "artist": "Synestia / Disembodied Tyrant",
+      "album": "The Poetic Edda",
+      "duration_ms": 228850,
+      "apple": {}
+    },
+    {
+      "id": 28283350,
+      "name": "比较幸福",
+      "artists": [
+        "孙燕姿"
+      ],
+      "artist": "孙燕姿",
+      "album": "克卜勒",
+      "duration_ms": 278413,
+      "apple": {}
+    },
+    {
+      "id": 1404531626,
+      "name": "窃笑",
+      "artists": [
+        "魏如萱"
+      ],
+      "artist": "魏如萱",
+      "album": "藏着并不等于遗忘",
+      "duration_ms": 222266,
+      "apple": {}
+    },
+    {
+      "id": 3464767376,
+      "name": "Gnawa",
+      "artists": [
+        "Ami Taf Ra",
+        "Kamasi Washington"
+      ],
+      "artist": "Ami Taf Ra / Kamasi Washington",
+      "album": "I’m The Freedom",
+      "duration_ms": 435654,
+      "apple": {}
+    },
+    {
+      "id": 3378867786,
+      "name": "Ne Plus Ultra",
+      "artists": [
+        "ear"
+      ],
+      "artist": "ear",
+      "album": "Rumspringa",
+      "duration_ms": 169285,
+      "apple": {}
+    },
+    {
+      "id": 529557261,
+      "name": "YO! MY SAINT (Film Version)",
+      "artists": [
+        "Karen O",
+        "Michael Kiwanuka"
+      ],
+      "artist": "Karen O / Michael Kiwanuka",
+      "album": "YO! MY SAINT (Film Version)",
+      "duration_ms": 310966,
+      "apple": {}
+    }
+  ]
+}
