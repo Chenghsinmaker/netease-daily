@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-23",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 1814034149,
+      "name": "Love Is...",
+      "artists": [
+        "POiSON GiRL FRiEND"
+      ],
+      "artist": "POiSON GiRL FRiEND",
+      "album": "Love Me",
+      "duration_ms": 333766,
+      "apple": {}
+    },
+    {
+      "id": 22724414,
+      "name": "すべてが冬の色",
+      "artists": [
+        "原みどり"
+      ],
+      "artist": "原みどり",
+      "album": "MiDo",
+      "duration_ms": 329386,
+      "apple": {}
+    },
+    {
+      "id": 316729,
+      "name": "ㄛㄛ",
+      "artists": [
+        "伊能静"
+      ],
+      "artist": "伊能静",
+      "album": "关不住",
+      "duration_ms": 287773,
+      "apple": {}
+    },
+    {
+      "id": 214347,
+      "name": "爱上一个人",
+      "artists": [
+        "陈慧琳"
+      ],
+      "artist": "陈慧琳",
+      "album": "爱情来了",
+      "duration_ms": 274413,
+      "apple": {}
+    },
+    {
+      "id": 3430819156,
+      "name": "white gummy",
+      "artists": [
+        "Ayleen Valentine"
+      ],
+      "artist": "Ayleen Valentine",
+      "album": "white gummy",
+      "duration_ms": 237068,
+      "apple": {}
+    },
+    {
+      "id": 543656197,
+      "name": "爱我爱我",
+      "artists": [
+        "任贤齐",
+        "莫文蔚"
+      ],
+      "artist": "任贤齐 / 莫文蔚",
+      "album": "驿动男女心",
+      "duration_ms": 256799,
+      "apple": {}
+    },
+    {
+      "id": 187382,
+      "name": "侯斯顿之恋",
+      "artists": [
+        "张国荣"
+      ],
+      "artist": "张国荣",
+      "album": "大热",
+      "duration_ms": 254600,
+      "apple": {}
+    },
+    {
+      "id": 1386735058,
+      "name": "Nites Like This",
+      "artists": [
+        "Choir Boy"
+      ],
+      "artist": "Choir Boy",
+      "album": "Nites Like This",
+      "duration_ms": 343231,
+      "apple": {}
+    },
+    {
+      "id": 1360464757,
+      "name": "Firasat",
+      "artists": [
+        "Marcell"
+      ],
+      "artist": "Marcell",
+      "album": "Marcell",
+      "duration_ms": 247853,
+      "apple": {}
+    },
+    {
+      "id": 1832952,
+      "name": "Nowhere",
+      "artists": [
+        "Parov Stelar"
+      ],
+      "artist": "Parov Stelar",
+      "album": "That Swing",
+      "duration_ms": 223946,
+      "apple": {}
+    },
+    {
+      "id": 410654341,
+      "name": "マスカット",
+      "artists": [
+        "平原綾香"
+      ],
+      "artist": "平原綾香",
+      "album": "LOVE",
+      "duration_ms": 360813,
+      "apple": {}
+    },
+    {
+      "id": 343187,
+      "name": "爱不持久",
+      "artists": [
+        "小S"
+      ],
+      "artist": "小S",
+      "album": "变态少女",
+      "duration_ms": 251106,
+      "apple": {}
+    },
+    {
+      "id": 290147,
+      "name": "游来游去",
+      "artists": [
+        "孙悦"
+      ],
+      "artist": "孙悦",
+      "album": "幸福沙漏",
+      "duration_ms": 254480,
+      "apple": {}
+    },
+    {
+      "id": 27510199,
+      "name": "我要在穿得少少的季节和你再见(完。)",
+      "artists": [
+        "葛洛力"
+      ],
+      "artist": "葛洛力",
+      "album": "小闹剧。选集",
+      "duration_ms": 362000,
+      "apple": {}
+    },
+    {
+      "id": 256908,
+      "name": "夜游",
+      "artists": [
+        "李心洁"
+      ],
+      "artist": "李心洁",
+      "album": "裙摆摇摇",
+      "duration_ms": 205426,
+      "apple": {}
+    },
+    {
+      "id": 208993,
+      "name": "透明对白",
+      "artists": [
+        "曹方"
+      ],
+      "artist": "曹方",
+      "album": "黑色香水",
+      "duration_ms": 235933,
+      "apple": {}
+    },
+    {
+      "id": 255578,
+      "name": "灰",
+      "artists": [
+        "林忆莲"
+      ],
+      "artist": "林忆莲",
+      "album": "盖亚",
+      "duration_ms": 253920,
+      "apple": {}
+    },
+    {
+      "id": 315927,
+      "name": "一个人旅行",
+      "artists": [
+        "袁泉"
+      ],
+      "artist": "袁泉",
+      "album": "Short Stay 冲绳",
+      "duration_ms": 266520,
+      "apple": {}
+    },
+    {
+      "id": 25860229,
+      "name": "猜不透",
+      "artists": [
+        "戴佩妮"
+      ],
+      "artist": "戴佩妮",
+      "album": "Penny",
+      "duration_ms": 254466,
+      "apple": {}
+    },
+    {
+      "id": 210872,
+      "name": "把月光射下来",
+      "artists": [
+        "蔡琴"
+      ],
+      "artist": "蔡琴",
+      "album": "遇见",
+      "duration_ms": 218493,
+      "apple": {}
+    },
+    {
+      "id": 327134,
+      "name": "偶遇",
+      "artists": [
+        "周迅"
+      ],
+      "artist": "周迅",
+      "album": "偶遇",
+      "duration_ms": 194306,
+      "apple": {}
+    },
+    {
+      "id": 3468651009,
+      "name": "燕子",
+      "artists": [
+        "徐佳莹"
+      ],
+      "artist": "徐佳莹",
+      "album": "声音的隐喻",
+      "duration_ms": 250555,
+      "apple": {}
+    },
+    {
+      "id": 21723621,
+      "name": "Maybe Tomorrow",
+      "artists": [
+        "Stereophonics"
+      ],
+      "artist": "Stereophonics",
+      "album": "You Gotta Go There To Come Back",
+      "duration_ms": 272946,
+      "apple": {}
+    },
+    {
+      "id": 22747952,
+      "name": "Choose me",
+      "artists": [
+        "i-dep"
+      ],
+      "artist": "i-dep",
+      "album": "Super Departure",
+      "duration_ms": 378160,
+      "apple": {}
+    },
+    {
+      "id": 17570414,
+      "name": "Ode To Solitude",
+      "artists": [
+        "Estatic Fear"
+      ],
+      "artist": "Estatic Fear",
+      "album": "Somnium Obmutum",
+      "duration_ms": 1112000,
+      "apple": {}
+    },
+    {
+      "id": 209416,
+      "name": "不应该",
+      "artists": [
+        "陈绮贞"
+      ],
+      "artist": "陈绮贞",
+      "album": "Groupies吉他手",
+      "duration_ms": 186453,
+      "apple": {}
+    },
+    {
+      "id": 3463216380,
+      "name": "Largate",
+      "artists": [
+        "Kali Uchis",
+        "Helado Negro"
+      ],
+      "artist": "Kali Uchis / Helado Negro",
+      "album": "Grand Theft Auto VI: The Album",
+      "duration_ms": 200571,
+      "apple": {}
+    },
+    {
+      "id": 3464482597,
+      "name": "Lavender Buds",
+      "artists": [
+        "El Michels Affair"
+      ],
+      "artist": "El Michels Affair",
+      "album": "Lavender Buds b/w Nettle Leaves",
+      "duration_ms": 208170,
+      "apple": {}
+    },
+    {
+      "id": 2089954746,
+      "name": "Frisco Blues",
+      "artists": [
+        "Lewis OfMan"
+      ],
+      "artist": "Lewis OfMan",
+      "album": "Frisco Blues",
+      "duration_ms": 247800,
+      "apple": {}
+    },
+    {
+      "id": 2147336636,
+      "name": "I Go Meow",
+      "artists": [
+        "The Kiffness"
+      ],
+      "artist": "The Kiffness",
+      "album": "I Go Meow",
+      "duration_ms": 131571,
+      "apple": {}
+    }
+  ]
+}
