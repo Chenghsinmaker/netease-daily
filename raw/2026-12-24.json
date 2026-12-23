@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-24",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 2606899244,
+      "name": "Love Supreme (feat. Reinaria)",
+      "artists": [
+        "Uyama Hiroto",
+        "Reinaria"
+      ],
+      "artist": "Uyama Hiroto / Reinaria",
+      "album": "Breath of Love",
+      "duration_ms": 244539,
+      "apple": {}
+    },
+    {
+      "id": 104036,
+      "name": "不要说再见",
+      "artists": [
+        "纪宏仁"
+      ],
+      "artist": "纪宏仁",
+      "album": "这次来真的",
+      "duration_ms": 244000,
+      "apple": {}
+    },
+    {
+      "id": 25641657,
+      "name": "给我一段仁爱路",
+      "artists": [
+        "彭羚"
+      ],
+      "artist": "彭羚",
+      "album": "一枝花",
+      "duration_ms": 254722,
+      "apple": {}
+    },
+    {
+      "id": 259810,
+      "name": "不怕付出",
+      "artists": [
+        "蓝心湄"
+      ],
+      "artist": "蓝心湄",
+      "album": "你开心了湄？",
+      "duration_ms": 279160,
+      "apple": {}
+    },
+    {
+      "id": 2161090881,
+      "name": "Present Tense Jonny, Thom & a CR78",
+      "artists": [
+        "Radiohead"
+      ],
+      "artist": "Radiohead",
+      "album": "Present Tense",
+      "duration_ms": 313400,
+      "apple": {}
+    },
+    {
+      "id": 25769490,
+      "name": "Kisses in the Wind",
+      "artists": [
+        "王菲"
+      ],
+      "artist": "王菲",
+      "album": "Coming Home",
+      "duration_ms": 243000,
+      "apple": {}
+    },
+    {
+      "id": 1807002899,
+      "name": "金阁寺",
+      "artists": [
+        "wes10hill"
+      ],
+      "artist": "wes10hill",
+      "album": "金阁寺",
+      "duration_ms": 196800,
+      "apple": {}
+    },
+    {
+      "id": 604844,
+      "name": "愛はどうして",
+      "artists": [
+        "具島直子"
+      ],
+      "artist": "具島直子",
+      "album": "Quiet Emotion",
+      "duration_ms": 296693,
+      "apple": {}
+    },
+    {
+      "id": 2142257895,
+      "name": "Frustrated",
+      "artists": [
+        "Blade and Bath"
+      ],
+      "artist": "Blade and Bath",
+      "album": "Rotten in Loneliness",
+      "duration_ms": 308819,
+      "apple": {}
+    },
+    {
+      "id": 301343,
+      "name": "我在那天的窗外",
+      "artists": [
+        "魏雪漫"
+      ],
+      "artist": "魏雪漫",
+      "album": "天使的咒语",
+      "duration_ms": 313773,
+      "apple": {}
+    },
+    {
+      "id": 229002,
+      "name": "午夜微风",
+      "artists": [
+        "邓丽君"
+      ],
+      "artist": "邓丽君",
+      "album": "我只在乎你",
+      "duration_ms": 258186,
+      "apple": {}
+    },
+    {
+      "id": 1466774084,
+      "name": "**** The World",
+      "artists": [
+        "Richard Cheese",
+        "Richard Cheese & Lounge Against The Machine"
+      ],
+      "artist": "Richard Cheese / Richard Cheese & Lounge Against The Machine",
+      "album": "Numbers Of The Beast",
+      "duration_ms": 142236,
+      "apple": {}
+    },
+    {
+      "id": 27536479,
+      "name": "Whatever Happens",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "artist": "Michael Jackson",
+      "album": "The Indispensable Collection",
+      "duration_ms": 296733,
+      "apple": {}
+    },
+    {
+      "id": 67421,
+      "name": "漩涡",
+      "artists": [
+        "陈辉阳"
+      ],
+      "artist": "陈辉阳",
+      "album": "Demo Collection Volume 1 Favorites",
+      "duration_ms": 180026,
+      "apple": {}
+    },
+    {
+      "id": 248685,
+      "name": "到底谁是伊",
+      "artists": [
+        "江蕙"
+      ],
+      "artist": "江蕙",
+      "album": "江蕙10年‧典藏精选",
+      "duration_ms": 189066,
+      "apple": {}
+    },
+    {
+      "id": 2006521455,
+      "name": "虹～ダンボール",
+      "artists": [
+        "螢"
+      ],
+      "artist": "螢",
+      "album": "ガラクタ",
+      "duration_ms": 274466,
+      "apple": {}
+    },
+    {
+      "id": 306557,
+      "name": "You Love Me",
+      "artists": [
+        "许哲珮"
+      ],
+      "artist": "许哲珮",
+      "album": "雪人",
+      "duration_ms": 221840,
+      "apple": {}
+    },
+    {
+      "id": 18300141,
+      "name": "Anesthetize",
+      "artists": [
+        "Porcupine Tree"
+      ],
+      "artist": "Porcupine Tree",
+      "album": "Fear of a Blank Planet",
+      "duration_ms": 1072313,
+      "apple": {}
+    },
+    {
+      "id": 208967,
+      "name": "青春",
+      "artists": [
+        "陈珊妮"
+      ],
+      "artist": "陈珊妮",
+      "album": "I Love You, John",
+      "duration_ms": 208332,
+      "apple": {}
+    },
+    {
+      "id": 27733392,
+      "name": "体温",
+      "artists": [
+        "梁一贞"
+      ],
+      "artist": "梁一贞",
+      "album": "未满",
+      "duration_ms": 248066,
+      "apple": {}
+    },
+    {
+      "id": 1984693777,
+      "name": "PALE MOON",
+      "artists": [
+        "paris match"
+      ],
+      "artist": "paris match",
+      "album": "PALE MOON",
+      "duration_ms": 382734,
+      "apple": {}
+    },
+    {
+      "id": 17559346,
+      "name": "Misanthropolis",
+      "artists": [
+        "Noumena"
+      ],
+      "artist": "Noumena",
+      "album": "Anatomy of Life",
+      "duration_ms": 258240,
+      "apple": {}
+    },
+    {
+      "id": 3462128953,
+      "name": "Fading Genesis",
+      "artists": [
+        "DeadTrees"
+      ],
+      "artist": "DeadTrees",
+      "album": "Decaying As Ever · Forgotten As Ever",
+      "duration_ms": 366153,
+      "apple": {}
+    },
+    {
+      "id": 382097,
+      "name": "我不小心",
+      "artists": [
+        "Tizzy Bac"
+      ],
+      "artist": "Tizzy Bac",
+      "album": "我想你会变成这样都是我害的",
+      "duration_ms": 338941,
+      "apple": {}
+    },
+    {
+      "id": 595448,
+      "name": "David Hamilton",
+      "artists": [
+        "カヒミ・カリィ"
+      ],
+      "artist": "カヒミ・カリィ",
+      "album": "Tiny King Kong",
+      "duration_ms": 252000,
+      "apple": {}
+    },
+    {
+      "id": 2864625,
+      "name": "Silent Night",
+      "artists": [
+        "Jingle Cats"
+      ],
+      "artist": "Jingle Cats",
+      "album": "Meowy Christmas",
+      "duration_ms": 192453,
+      "apple": {}
+    },
+    {
+      "id": 2196943,
+      "name": "Save Some Love",
+      "artists": [
+        "Blind Divine"
+      ],
+      "artist": "Blind Divine",
+      "album": "Queen Of Venom",
+      "duration_ms": 212040,
+      "apple": {}
+    },
+    {
+      "id": 18003424,
+      "name": "You Have Been Loved",
+      "artists": [
+        "George Michael"
+      ],
+      "artist": "George Michael",
+      "album": "Older",
+      "duration_ms": 329000,
+      "apple": {}
+    },
+    {
+      "id": 3382180136,
+      "name": "The Pause",
+      "artists": [
+        "罗诗粟"
+      ],
+      "artist": "罗诗粟",
+      "album": "Between the Beats",
+      "duration_ms": 283865,
+      "apple": {}
+    },
+    {
+      "id": 1859321,
+      "name": "氧气",
+      "artists": [
+        "郝蕾"
+      ],
+      "artist": "郝蕾",
+      "album": "颐和园",
+      "duration_ms": 158145,
+      "apple": {}
+    }
+  ]
+}
