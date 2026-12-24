@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-25",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 866179,
+      "name": "CRUCIFY MY LOVE",
+      "artists": [
+        "X JAPAN"
+      ],
+      "artist": "X JAPAN",
+      "album": "DAHLIA",
+      "duration_ms": 276360,
+      "apple": {}
+    },
+    {
+      "id": 306733,
+      "name": "Falling",
+      "artists": [
+        "许美静"
+      ],
+      "artist": "许美静",
+      "album": "静电",
+      "duration_ms": 248080,
+      "apple": {}
+    },
+    {
+      "id": 209226,
+      "name": "Day & Night",
+      "artists": [
+        "蔡健雅"
+      ],
+      "artist": "蔡健雅",
+      "album": "I Do Believe",
+      "duration_ms": 252800,
+      "apple": {}
+    },
+    {
+      "id": 316115,
+      "name": "你懂吗",
+      "artists": [
+        "杨乃文"
+      ],
+      "artist": "杨乃文",
+      "album": "One",
+      "duration_ms": 268724,
+      "apple": {}
+    },
+    {
+      "id": 3413659448,
+      "name": "フラメンコ（デモ）",
+      "artists": [
+        "betcover!!"
+      ],
+      "artist": "betcover!!",
+      "album": "フラメンコ（デモ）",
+      "duration_ms": 278662,
+      "apple": {}
+    },
+    {
+      "id": 2878563,
+      "name": "Lichterloh",
+      "artists": [
+        "Kammerflimmer Kollektief"
+      ],
+      "artist": "Kammerflimmer Kollektief",
+      "album": "Absencen",
+      "duration_ms": 416773,
+      "apple": {}
+    },
+    {
+      "id": 478736315,
+      "name": "Помоги Мне Понять",
+      "artists": [
+        "Lunatii"
+      ],
+      "artist": "Lunatii",
+      "album": "Elimino",
+      "duration_ms": 367582,
+      "apple": {}
+    },
+    {
+      "id": 5236297,
+      "name": "黑夜尽头",
+      "artists": [
+        "黄立行"
+      ],
+      "artist": "黄立行",
+      "album": "爱恨一百年",
+      "duration_ms": 218666,
+      "apple": {}
+    },
+    {
+      "id": 212500,
+      "name": "如何解释爱 (How to explain love)",
+      "artists": [
+        "陈冠蒨"
+      ],
+      "artist": "陈冠蒨",
+      "album": "欲言又止",
+      "duration_ms": 233600,
+      "apple": {}
+    },
+    {
+      "id": 22709338,
+      "name": "ファースト・スノウ",
+      "artists": [
+        "陣内大蔵"
+      ],
+      "artist": "陣内大蔵",
+      "album": "コンプリートアルバム",
+      "duration_ms": 317533,
+      "apple": {}
+    },
+    {
+      "id": 366460,
+      "name": "爱要怎麽戒",
+      "artists": [
+        "梦飞船"
+      ],
+      "artist": "梦飞船",
+      "album": "航行记录3",
+      "duration_ms": 273986,
+      "apple": {}
+    },
+    {
+      "id": 307788,
+      "name": "无声情歌",
+      "artists": [
+        "辛晓琪",
+        "齐秦"
+      ],
+      "artist": "辛晓琪 / 齐秦",
+      "album": "遇见快乐",
+      "duration_ms": 277133,
+      "apple": {}
+    },
+    {
+      "id": 3454208976,
+      "name": "blocking a scene you can't remember",
+      "artists": [
+        "PISS"
+      ],
+      "artist": "PISS",
+      "album": "you made me / skin on linen",
+      "duration_ms": 289262,
+      "apple": {}
+    },
+    {
+      "id": 382140,
+      "name": "Interlude 1 - Piao Zhe (Floating In The Air)",
+      "artists": [
+        "The Marshmallow Kisses"
+      ],
+      "artist": "The Marshmallow Kisses",
+      "album": "Ciao! Baby",
+      "duration_ms": 93231,
+      "apple": {}
+    },
+    {
+      "id": 284720,
+      "name": "Edge Of Dream",
+      "artists": [
+        "齐豫"
+      ],
+      "artist": "齐豫",
+      "album": "C'est La Vie",
+      "duration_ms": 272413,
+      "apple": {}
+    },
+    {
+      "id": 469744555,
+      "name": "Reaching",
+      "artists": [
+        "Buckethead"
+      ],
+      "artist": "Buckethead",
+      "album": "Echo",
+      "duration_ms": 490282,
+      "apple": {}
+    },
+    {
+      "id": 3317628220,
+      "name": "我想要的只有我能够",
+      "artists": [
+        "温格华生"
+      ],
+      "artist": "温格华生",
+      "album": "我想要的只有我能够",
+      "duration_ms": 310964,
+      "apple": {}
+    },
+    {
+      "id": 435306326,
+      "name": "Wei Cheng (围城）",
+      "artists": [
+        "YEHAIYAHAN"
+      ],
+      "artist": "YEHAIYAHAN",
+      "album": "围城－阿龙＋YEHAIYAHAN+JahjahWay",
+      "duration_ms": 309904,
+      "apple": {}
+    },
+    {
+      "id": 26192672,
+      "name": "My Mind Is Too Weak To Forget",
+      "artists": [
+        "Dreariness"
+      ],
+      "artist": "Dreariness",
+      "album": "My Mind is too Weak to Forget",
+      "duration_ms": 643000,
+      "apple": {}
+    },
+    {
+      "id": 230067,
+      "name": "蛤",
+      "artists": [
+        "范晓萱"
+      ],
+      "artist": "范晓萱",
+      "album": "还有别的办法吗",
+      "duration_ms": 216947,
+      "apple": {}
+    },
+    {
+      "id": 473602579,
+      "name": "那些酒精成癮的日子",
+      "artists": [
+        "郑宜农"
+      ],
+      "artist": "郑宜农",
+      "album": "PLUTO",
+      "duration_ms": 276640,
+      "apple": {}
+    },
+    {
+      "id": 2092281819,
+      "name": "Ancora, ancora, ancora (Extended Version) [Mark Ronson Remix]",
+      "artists": [
+        "Mina"
+      ],
+      "artist": "Mina",
+      "album": "Ancora, ancora, ancora (Mark Ronson Remix)",
+      "duration_ms": 345143,
+      "apple": {}
+    },
+    {
+      "id": 238559,
+      "name": "诡计",
+      "artists": [
+        "何欣穗"
+      ],
+      "artist": "何欣穗",
+      "album": "她的。发光摇摆",
+      "duration_ms": 264661,
+      "apple": {}
+    },
+    {
+      "id": 343286,
+      "name": "女扮男生",
+      "artists": [
+        "at17"
+      ],
+      "artist": "at17",
+      "album": "Kiss Kiss Kiss",
+      "duration_ms": 199906,
+      "apple": {}
+    },
+    {
+      "id": 3433398325,
+      "name": "害羞的侵略",
+      "artists": [
+        "曾轶可"
+      ],
+      "artist": "曾轶可",
+      "album": "害羞的侵略 / SHY ATTACK",
+      "duration_ms": 229640,
+      "apple": {}
+    },
+    {
+      "id": 2145385062,
+      "name": "杏仁痞子豆腐心",
+      "artists": [
+        "苏照钦"
+      ],
+      "artist": "苏照钦",
+      "album": "797",
+      "duration_ms": 137295,
+      "apple": {}
+    },
+    {
+      "id": 28121871,
+      "name": "Wild Autumn Wind",
+      "artists": [
+        "Caladan Brood"
+      ],
+      "artist": "Caladan Brood",
+      "album": "Echoes of Battle",
+      "duration_ms": 826826,
+      "apple": {}
+    },
+    {
+      "id": 1840970323,
+      "name": "17岁的你",
+      "artists": [
+        "以莉.高露"
+      ],
+      "artist": "以莉.高露",
+      "album": "寻找你",
+      "duration_ms": 313293,
+      "apple": {}
+    },
+    {
+      "id": 5199722,
+      "name": "Mary's Theme",
+      "artists": [
+        "Stelvio Cipriani"
+      ],
+      "artist": "Stelvio Cipriani",
+      "album": "Easy Tempo Vol. 10: ...End Titles",
+      "duration_ms": 128522,
+      "apple": {}
+    },
+    {
+      "id": 2685998505,
+      "name": "You got time and I got money",
+      "artists": [
+        "Smerz"
+      ],
+      "artist": "Smerz",
+      "album": "Big city life",
+      "duration_ms": 271583,
+      "apple": {}
+    }
+  ]
+}
