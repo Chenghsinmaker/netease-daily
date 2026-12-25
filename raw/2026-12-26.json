@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-26",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 26066727,
+      "name": "Please Don't  Leave Me",
+      "artists": [
+        "Pretty Maids"
+      ],
+      "artist": "Pretty Maids",
+      "album": "Screamin' Live (Jap. Ed.)",
+      "duration_ms": 406372,
+      "apple": {}
+    },
+    {
+      "id": 256432,
+      "name": "不要你离去",
+      "artists": [
+        "刘沁"
+      ],
+      "artist": "刘沁",
+      "album": "青睐",
+      "duration_ms": 262733,
+      "apple": {}
+    },
+    {
+      "id": 5249465,
+      "name": "失乐园",
+      "artists": [
+        "汤旭"
+      ],
+      "artist": "汤旭",
+      "album": "明天的下午茶",
+      "duration_ms": 239751,
+      "apple": {}
+    },
+    {
+      "id": 357696,
+      "name": "初夜",
+      "artists": [
+        "坏碑唇"
+      ],
+      "artist": "坏碑唇",
+      "album": "三姑六婆",
+      "duration_ms": 300373,
+      "apple": {}
+    },
+    {
+      "id": 293609,
+      "name": "失去",
+      "artists": [
+        "同恩"
+      ],
+      "artist": "同恩",
+      "album": "做自己 Be Myself",
+      "duration_ms": 299560,
+      "apple": {}
+    },
+    {
+      "id": 523367,
+      "name": "Happy Birthday~爱が生まれた~",
+      "artists": [
+        "玉置浩二"
+      ],
+      "artist": "玉置浩二",
+      "album": "Best Harvest",
+      "duration_ms": 281093,
+      "apple": {}
+    },
+    {
+      "id": 1836481788,
+      "name": "Even Thy Screams Are Silent",
+      "artists": [
+        "Xathrites"
+      ],
+      "artist": "Xathrites",
+      "album": "Even Thy Screams Are Silent",
+      "duration_ms": 308214,
+      "apple": {}
+    },
+    {
+      "id": 189232,
+      "name": "毛衣",
+      "artists": [
+        "张学友"
+      ],
+      "artist": "张学友",
+      "album": "想和你去吹吹风",
+      "duration_ms": 261506,
+      "apple": {}
+    },
+    {
+      "id": 446549645,
+      "name": "Eclosion",
+      "artists": [
+        "Alcest"
+      ],
+      "artist": "Alcest",
+      "album": "Kodama (Deluxe edition)",
+      "duration_ms": 534826,
+      "apple": {}
+    },
+    {
+      "id": 3344785501,
+      "name": "妈妈一起飞吧，妈妈一起摇滚吧",
+      "artists": [
+        "舌头"
+      ],
+      "artist": "舌头",
+      "album": "妈妈一起飞吧，妈妈一起摇滚吧",
+      "duration_ms": 508000,
+      "apple": {}
+    },
+    {
+      "id": 2715044725,
+      "name": "幸福の培養",
+      "artists": [
+        "kinoue64"
+      ],
+      "artist": "kinoue64",
+      "album": "幸福の培養",
+      "duration_ms": 175714,
+      "apple": {}
+    },
+    {
+      "id": 2165889860,
+      "name": "It takes some time (feat. 赵宇)",
+      "artists": [
+        "磊落"
+      ],
+      "artist": "磊落",
+      "album": "It takes some time",
+      "duration_ms": 397550,
+      "apple": {}
+    },
+    {
+      "id": 865465513,
+      "name": "You Without End",
+      "artists": [
+        "Deafheaven"
+      ],
+      "artist": "Deafheaven",
+      "album": "Ordinary Corrupt Human Love",
+      "duration_ms": 456440,
+      "apple": {}
+    },
+    {
+      "id": 307381,
+      "name": "透气",
+      "artists": [
+        "许茹芸"
+      ],
+      "artist": "许茹芸",
+      "album": "你是最ㄞˋ",
+      "duration_ms": 173917,
+      "apple": {}
+    },
+    {
+      "id": 3368817522,
+      "name": "Wisteria",
+      "artists": [
+        "東京酒吐座"
+      ],
+      "artist": "東京酒吐座",
+      "album": "Remains",
+      "duration_ms": 308413,
+      "apple": {}
+    },
+    {
+      "id": 303370,
+      "name": "舞蝶",
+      "artists": [
+        "王思思"
+      ],
+      "artist": "王思思",
+      "album": "花心思",
+      "duration_ms": 271480,
+      "apple": {}
+    },
+    {
+      "id": 318102,
+      "name": "牛仔裤日记",
+      "artists": [
+        "宇珩"
+      ],
+      "artist": "宇珩",
+      "album": "從這裏到那裏",
+      "duration_ms": 224449,
+      "apple": {}
+    },
+    {
+      "id": 391349,
+      "name": "地中海",
+      "artists": [
+        "译乐队"
+      ],
+      "artist": "译乐队",
+      "album": "零壹",
+      "duration_ms": 381040,
+      "apple": {}
+    },
+    {
+      "id": 247823,
+      "name": "比天空还远的季节",
+      "artists": [
+        "金海心"
+      ],
+      "artist": "金海心",
+      "album": "独立日",
+      "duration_ms": 276840,
+      "apple": {}
+    },
+    {
+      "id": 5326801,
+      "name": "手记",
+      "artists": [
+        "Rain"
+      ],
+      "artist": "Rain",
+      "album": "手记",
+      "duration_ms": 255160,
+      "apple": {}
+    },
+    {
+      "id": 1323304551,
+      "name": "A148",
+      "artists": [
+        "The Shanghai Restoration Project"
+      ],
+      "artist": "The Shanghai Restoration Project",
+      "album": "A148",
+      "duration_ms": 251162,
+      "apple": {}
+    },
+    {
+      "id": 3380588155,
+      "name": "秋千",
+      "artists": [
+        "汪川"
+      ],
+      "artist": "汪川",
+      "album": "天使音乐",
+      "duration_ms": 242000,
+      "apple": {}
+    },
+    {
+      "id": 2106121995,
+      "name": "喜宴",
+      "artists": [
+        "Aliosha"
+      ],
+      "artist": "Aliosha",
+      "album": "The Wedding Banquet",
+      "duration_ms": 290271,
+      "apple": {}
+    },
+    {
+      "id": 18847052,
+      "name": "Talullah",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "artist": "Jamiroquai",
+      "album": "Dynamite",
+      "duration_ms": 362115,
+      "apple": {}
+    },
+    {
+      "id": 506796815,
+      "name": "About Her",
+      "artists": [
+        "Malcolm McLaren"
+      ],
+      "artist": "Malcolm McLaren",
+      "album": "Kill Bill Vol. 2 Original Soundtrack",
+      "duration_ms": 289986,
+      "apple": {}
+    },
+    {
+      "id": 1952659898,
+      "name": "Different Masks For Different Days",
+      "artists": [
+        "FKJ"
+      ],
+      "artist": "FKJ",
+      "album": "V I N C E N T",
+      "duration_ms": 264986,
+      "apple": {}
+    },
+    {
+      "id": 3381014377,
+      "name": "how do i feel / am i enough",
+      "artists": [
+        "loser_theorem"
+      ],
+      "artist": "loser_theorem",
+      "album": "how do i feel / am i enough",
+      "duration_ms": 247913,
+      "apple": {}
+    },
+    {
+      "id": 2057972243,
+      "name": "All the Good Times Never Die",
+      "artists": [
+        "LEISURE",
+        "Night Tapes"
+      ],
+      "artist": "LEISURE / Night Tapes",
+      "album": "All the Good Times Never Die",
+      "duration_ms": 188800,
+      "apple": {}
+    },
+    {
+      "id": 22716607,
+      "name": "And it's so beautiful (feat. Kitty Brown)",
+      "artists": [
+        "James Shimoji",
+        "Kitty Brown"
+      ],
+      "artist": "James Shimoji / Kitty Brown",
+      "album": "REDLINE Original Soundtrack",
+      "duration_ms": 289826,
+      "apple": {}
+    },
+    {
+      "id": 35955312,
+      "name": "1945",
+      "artists": [
+        "lasah"
+      ],
+      "artist": "lasah",
+      "album": "\"I LOVE YOU, \"",
+      "duration_ms": 236175,
+      "apple": {}
+    }
+  ]
+}
