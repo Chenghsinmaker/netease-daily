@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-27",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 1975518974,
+      "name": "Love On The Run",
+      "artists": [
+        "Broken Bells"
+      ],
+      "artist": "Broken Bells",
+      "album": "Love On The Run",
+      "duration_ms": 423346,
+      "apple": {}
+    },
+    {
+      "id": 2660498909,
+      "name": "透明对白 2024 Version",
+      "artists": [
+        "曹方"
+      ],
+      "artist": "曹方",
+      "album": "黑色香水二十年·新歌+精选辑",
+      "duration_ms": 258281,
+      "apple": {}
+    },
+    {
+      "id": 223939,
+      "name": "躲在夜里",
+      "artists": [
+        "戴佩妮"
+      ],
+      "artist": "戴佩妮",
+      "album": "No Penn, No Gain",
+      "duration_ms": 248066,
+      "apple": {}
+    },
+    {
+      "id": 33207607,
+      "name": "两人雨天",
+      "artists": [
+        "宇宙人"
+      ],
+      "artist": "宇宙人",
+      "album": "一万小时",
+      "duration_ms": 286440,
+      "apple": {}
+    },
+    {
+      "id": 5243372,
+      "name": "第九夜",
+      "artists": [
+        "李玟"
+      ],
+      "artist": "李玟",
+      "album": "心情出口",
+      "duration_ms": 261499,
+      "apple": {}
+    },
+    {
+      "id": 111790,
+      "name": "流浪狗",
+      "artists": [
+        "李泉"
+      ],
+      "artist": "李泉",
+      "album": "2046",
+      "duration_ms": 269440,
+      "apple": {}
+    },
+    {
+      "id": 616456,
+      "name": "DANG DANG",
+      "artists": [
+        "松任谷由実"
+      ],
+      "artist": "松任谷由実",
+      "album": "PEARL PIERCE",
+      "duration_ms": 330048,
+      "apple": {}
+    },
+    {
+      "id": 344382,
+      "name": "写给这个下午",
+      "artists": [
+        "拜金小姐"
+      ],
+      "artist": "拜金小姐",
+      "album": "拜金小姐",
+      "duration_ms": 286532,
+      "apple": {}
+    },
+    {
+      "id": 195586,
+      "name": "夜消沉",
+      "artists": [
+        "张立基"
+      ],
+      "artist": "张立基",
+      "album": "I'll Never Forget You",
+      "duration_ms": 319576,
+      "apple": {}
+    },
+    {
+      "id": 31149882,
+      "name": "两个人的岛",
+      "artists": [
+        "野草莓"
+      ],
+      "artist": "野草莓",
+      "album": "两个人的岛",
+      "duration_ms": 199131,
+      "apple": {}
+    },
+    {
+      "id": 187252,
+      "name": "寂寞",
+      "artists": [
+        "张雨生"
+      ],
+      "artist": "张雨生",
+      "album": "雨生欢禧城",
+      "duration_ms": 289733,
+      "apple": {}
+    },
+    {
+      "id": 680551,
+      "name": "月に濡れたふたり",
+      "artists": [
+        "安全地帯"
+      ],
+      "artist": "安全地帯",
+      "album": "THE VERY BEST of 安全地帯",
+      "duration_ms": 282373,
+      "apple": {}
+    },
+    {
+      "id": 1814035954,
+      "name": "Love Me, Please Love Me",
+      "artists": [
+        "POiSON GiRL FRiEND"
+      ],
+      "artist": "POiSON GiRL FRiEND",
+      "album": "Love Me",
+      "duration_ms": 302579,
+      "apple": {}
+    },
+    {
+      "id": 297397,
+      "name": "晚秋",
+      "artists": [
+        "汤唯"
+      ],
+      "artist": "汤唯",
+      "album": "만추 (晚秋)",
+      "duration_ms": 237958,
+      "apple": {}
+    },
+    {
+      "id": 211523,
+      "name": "雨中城市",
+      "artists": [
+        "蔡琴"
+      ],
+      "artist": "蔡琴",
+      "album": "你不要那样看着我的眼睛",
+      "duration_ms": 276226,
+      "apple": {}
+    },
+    {
+      "id": 277612,
+      "name": "月蚀",
+      "artists": [
+        "莫文蔚"
+      ],
+      "artist": "莫文蔚",
+      "album": "十二楼的莫文蔚",
+      "duration_ms": 254466,
+      "apple": {}
+    },
+    {
+      "id": 2757242095,
+      "name": "Sing Me A Lullabye",
+      "artists": [
+        "Miyako Kobayashi"
+      ],
+      "artist": "Miyako Kobayashi",
+      "album": "Lullabye",
+      "duration_ms": 452226,
+      "apple": {}
+    },
+    {
+      "id": 3416886015,
+      "name": "Formentera Lady (Elemental Mix)",
+      "artists": [
+        "King Crimson"
+      ],
+      "artist": "King Crimson",
+      "album": "Islands (2026 David Singleton Elemental Mixes)",
+      "duration_ms": 615966,
+      "apple": {}
+    },
+    {
+      "id": 29004330,
+      "name": "Heavenly",
+      "artists": [
+        "Swallow"
+      ],
+      "artist": "Swallow",
+      "album": "Soft",
+      "duration_ms": 282000,
+      "apple": {}
+    },
+    {
+      "id": 210515,
+      "name": "暗舞",
+      "artists": [
+        "陈小霞"
+      ],
+      "artist": "陈小霞",
+      "album": "哈雷妈妈",
+      "duration_ms": 278866,
+      "apple": {}
+    },
+    {
+      "id": 327141,
+      "name": "大齐",
+      "artists": [
+        "周迅"
+      ],
+      "artist": "周迅",
+      "album": "偶遇",
+      "duration_ms": 230133,
+      "apple": {}
+    },
+    {
+      "id": 355501,
+      "name": "Every Word",
+      "artists": [
+        "Frandé"
+      ],
+      "artist": "Frandé",
+      "album": "受宠若惊",
+      "duration_ms": 264053,
+      "apple": {}
+    },
+    {
+      "id": 1880063391,
+      "name": "Sacrifice",
+      "artists": [
+        "London After Midnight"
+      ],
+      "artist": "London After Midnight",
+      "album": "Selected Scenes from the End of the World",
+      "duration_ms": 455853,
+      "apple": {}
+    },
+    {
+      "id": 2140813625,
+      "name": "The Invisible Man",
+      "artists": [
+        "Maruja"
+      ],
+      "artist": "Maruja",
+      "album": "Connla's Well",
+      "duration_ms": 365656,
+      "apple": {}
+    },
+    {
+      "id": 257058,
+      "name": "Steal A Kiss",
+      "artists": [
+        "林忆莲"
+      ],
+      "artist": "林忆莲",
+      "album": "Open Up",
+      "duration_ms": 268946,
+      "apple": {}
+    },
+    {
+      "id": 41666479,
+      "name": "東京ワルツ",
+      "artists": [
+        "ホテルニュートーキョー"
+      ],
+      "artist": "ホテルニュートーキョー",
+      "album": "ガウディの憂鬱",
+      "duration_ms": 392066,
+      "apple": {}
+    },
+    {
+      "id": 3312417741,
+      "name": "The Mocking Stars",
+      "artists": [
+        "LAUSSE THE CAT"
+      ],
+      "artist": "LAUSSE THE CAT",
+      "album": "The Mocking Stars",
+      "duration_ms": 645800,
+      "apple": {}
+    },
+    {
+      "id": 2735413907,
+      "name": "Real Life",
+      "artists": [
+        "ear"
+      ],
+      "artist": "ear",
+      "album": "The Most Dear and The Future",
+      "duration_ms": 139584,
+      "apple": {}
+    },
+    {
+      "id": 3466955801,
+      "name": "Still Sad",
+      "artists": [
+        "Lebanon Hanover"
+      ],
+      "artist": "Lebanon Hanover",
+      "album": "Still Sad",
+      "duration_ms": 280268,
+      "apple": {}
+    },
+    {
+      "id": 1825768874,
+      "name": "Peur des filles",
+      "artists": [
+        "L'Impératrice"
+      ],
+      "artist": "L'Impératrice",
+      "album": "Tako Tsubo",
+      "duration_ms": 208805,
+      "apple": {}
+    }
+  ]
+}
