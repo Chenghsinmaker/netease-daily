@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-28",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 2142257890,
+      "name": "Misanthrope",
+      "artists": [
+        "Blade and Bath"
+      ],
+      "artist": "Blade and Bath",
+      "album": "Rotten in Loneliness",
+      "duration_ms": 368004,
+      "apple": {}
+    },
+    {
+      "id": 2654774912,
+      "name": "蓝色雨",
+      "artists": [
+        "温岚"
+      ],
+      "artist": "温岚",
+      "album": "",
+      "duration_ms": 294707,
+      "apple": {}
+    },
+    {
+      "id": 3456666452,
+      "name": "You'll See_XX",
+      "artists": [
+        "Tizzy Bac"
+      ],
+      "artist": "Tizzy Bac",
+      "album": "You'll See_XX",
+      "duration_ms": 308930,
+      "apple": {}
+    },
+    {
+      "id": 185983,
+      "name": "我的心是为你跳",
+      "artists": [
+        "张震岳"
+      ],
+      "artist": "张震岳",
+      "album": "就是喜欢你",
+      "duration_ms": 340826,
+      "apple": {}
+    },
+    {
+      "id": 209324,
+      "name": "肥胖者悲哀",
+      "artists": [
+        "陈珊妮"
+      ],
+      "artist": "陈珊妮",
+      "album": "我从来不是幽默的女生",
+      "duration_ms": 245992,
+      "apple": {}
+    },
+    {
+      "id": 186471,
+      "name": "枕头",
+      "artists": [
+        "张国荣"
+      ],
+      "artist": "张国荣",
+      "album": "I Am What I Am",
+      "duration_ms": 253746,
+      "apple": {}
+    },
+    {
+      "id": 2680631339,
+      "name": "いとしのエリー",
+      "artists": [
+        "サザンオールスターズ"
+      ],
+      "artist": "サザンオールスターズ",
+      "album": "いとしのエリー",
+      "duration_ms": 266066,
+      "apple": {}
+    },
+    {
+      "id": 316881,
+      "name": "那么...",
+      "artists": [
+        "伊能静"
+      ],
+      "artist": "伊能静",
+      "album": "自己",
+      "duration_ms": 275773,
+      "apple": {}
+    },
+    {
+      "id": 344598,
+      "name": "1979",
+      "artists": [
+        "薄荷叶"
+      ],
+      "artist": "薄荷叶",
+      "album": "的士房间",
+      "duration_ms": 325026,
+      "apple": {}
+    },
+    {
+      "id": 1805290318,
+      "name": "河北墨麒麟",
+      "artists": [
+        "万能青年旅店"
+      ],
+      "artist": "万能青年旅店",
+      "album": "冀西南林路行",
+      "duration_ms": 688001,
+      "apple": {}
+    },
+    {
+      "id": 22818162,
+      "name": "Sunday Park",
+      "artists": [
+        "YEN TOWN BAND",
+        "Chara"
+      ],
+      "artist": "YEN TOWN BAND / Chara",
+      "album": "MONTAGE",
+      "duration_ms": 257665,
+      "apple": {}
+    },
+    {
+      "id": 19727854,
+      "name": "Close the World",
+      "artists": [
+        "Violet Indiana"
+      ],
+      "artist": "Violet Indiana",
+      "album": "Russian Doll",
+      "duration_ms": 406973,
+      "apple": {}
+    },
+    {
+      "id": 306615,
+      "name": "德国下雪了",
+      "artists": [
+        "许哲珮"
+      ],
+      "artist": "许哲珮",
+      "album": "许愿盒",
+      "duration_ms": 320773,
+      "apple": {}
+    },
+    {
+      "id": 2059623641,
+      "name": "因为你是部分的我自己",
+      "artists": [
+        "鱼千"
+      ],
+      "artist": "鱼千",
+      "album": "别搞文艺",
+      "duration_ms": 227647,
+      "apple": {}
+    },
+    {
+      "id": 3467840201,
+      "name": "Dogs (Early Version Rough Mix)",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "artist": "Pink Floyd",
+      "album": "Dogs (Early Version Rough Mix)",
+      "duration_ms": 1068533,
+      "apple": {}
+    },
+    {
+      "id": 209400,
+      "name": "小步舞曲",
+      "artists": [
+        "陈绮贞"
+      ],
+      "artist": "陈绮贞",
+      "album": "Groupies吉他手",
+      "duration_ms": 259720,
+      "apple": {}
+    },
+    {
+      "id": 299658,
+      "name": "推翻",
+      "artists": [
+        "王菲"
+      ],
+      "artist": "王菲",
+      "album": "只爱陌生人",
+      "duration_ms": 263360,
+      "apple": {}
+    },
+    {
+      "id": 595445,
+      "name": "Superfreak",
+      "artists": [
+        "カヒミ・カリィ"
+      ],
+      "artist": "カヒミ・カリィ",
+      "album": "Tiny King Kong",
+      "duration_ms": 304000,
+      "apple": {}
+    },
+    {
+      "id": 28977738,
+      "name": "对谁都好",
+      "artists": [
+        "萧亚轩"
+      ],
+      "artist": "萧亚轩",
+      "album": "不解释亲吻",
+      "duration_ms": 271160,
+      "apple": {}
+    },
+    {
+      "id": 1832088015,
+      "name": "Well Rested",
+      "artists": [
+        "Kero Kero Bonito"
+      ],
+      "artist": "Kero Kero Bonito",
+      "album": "Civilisation II",
+      "duration_ms": 430751,
+      "apple": {}
+    },
+    {
+      "id": 1993415810,
+      "name": "Hermosa Drive",
+      "artists": [
+        "Hermanos Gutiérrez"
+      ],
+      "artist": "Hermanos Gutiérrez",
+      "album": "El Bueno Y El Malo",
+      "duration_ms": 234038,
+      "apple": {}
+    },
+    {
+      "id": 306555,
+      "name": "Ice Hotel",
+      "artists": [
+        "许哲珮"
+      ],
+      "artist": "许哲珮",
+      "album": "雪人",
+      "duration_ms": 267173,
+      "apple": {}
+    },
+    {
+      "id": 551312,
+      "name": "I Miss You",
+      "artists": [
+        "akiko"
+      ],
+      "artist": "akiko",
+      "album": "mood indigo",
+      "duration_ms": 287466,
+      "apple": {}
+    },
+    {
+      "id": 297616,
+      "name": "爱你Mon Cheri",
+      "artists": [
+        "王筝"
+      ],
+      "artist": "王筝",
+      "album": "我们都是好孩子",
+      "duration_ms": 271720,
+      "apple": {}
+    },
+    {
+      "id": 571287,
+      "name": "絶え間なく (Taemanaku)",
+      "artists": [
+        "福原美穂"
+      ],
+      "artist": "福原美穂",
+      "album": "未来-ミライ-/もしかして",
+      "duration_ms": 319901,
+      "apple": {}
+    },
+    {
+      "id": 280177,
+      "name": "你是我的人",
+      "artists": [
+        "那英"
+      ],
+      "artist": "那英",
+      "album": "征服",
+      "duration_ms": 348373,
+      "apple": {}
+    },
+    {
+      "id": 1985421723,
+      "name": "Same Old Same Old",
+      "artists": [
+        "国蛋"
+      ],
+      "artist": "国蛋",
+      "album": "Earlier This Morning",
+      "duration_ms": 205868,
+      "apple": {}
+    },
+    {
+      "id": 1308010773,
+      "name": "看透",
+      "artists": [
+        "过又嘉"
+      ],
+      "artist": "过又嘉",
+      "album": "看透",
+      "duration_ms": 236970,
+      "apple": {}
+    },
+    {
+      "id": 5249461,
+      "name": "屋顶花园",
+      "artists": [
+        "蘑菇红"
+      ],
+      "artist": "蘑菇红",
+      "album": "明天的下午茶",
+      "duration_ms": 161332,
+      "apple": {}
+    },
+    {
+      "id": 3878848,
+      "name": "Dry Your Eyes",
+      "artists": [
+        "3rd Storee"
+      ],
+      "artist": "3rd Storee",
+      "album": "The 3rd Storee",
+      "duration_ms": 272000,
+      "apple": {}
+    }
+  ]
+}
