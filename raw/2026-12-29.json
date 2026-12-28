@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-29",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 3358731603,
+      "name": "Bus illusion 公车织梦",
+      "artists": [
+        "Dream Drug"
+      ],
+      "artist": "Dream Drug",
+      "album": "Dream Drug",
+      "duration_ms": 360443,
+      "apple": {}
+    },
+    {
+      "id": 1419652159,
+      "name": "All I Am",
+      "artists": [
+        "Heatwave"
+      ],
+      "artist": "Heatwave",
+      "album": "Candles",
+      "duration_ms": 221332,
+      "apple": {}
+    },
+    {
+      "id": 260268,
+      "name": "When Two Are In Love",
+      "artists": [
+        "蓝心湄"
+      ],
+      "artist": "蓝心湄",
+      "album": "Something in my eyes",
+      "duration_ms": 327626,
+      "apple": {}
+    },
+    {
+      "id": 212531,
+      "name": "两三个和弦 (2、3 chords)",
+      "artists": [
+        "陈冠蒨"
+      ],
+      "artist": "陈冠蒨",
+      "album": "欲言又止",
+      "duration_ms": 454440,
+      "apple": {}
+    },
+    {
+      "id": 25641645,
+      "name": "一枝花",
+      "artists": [
+        "彭羚"
+      ],
+      "artist": "彭羚",
+      "album": "一枝花",
+      "duration_ms": 254026,
+      "apple": {}
+    },
+    {
+      "id": 1938328093,
+      "name": "白",
+      "artists": [
+        "Dismal"
+      ],
+      "artist": "Dismal",
+      "album": "遺。白",
+      "duration_ms": 764525,
+      "apple": {}
+    },
+    {
+      "id": 1446962124,
+      "name": "どんな風なやり方をして",
+      "artists": [
+        "Yukie"
+      ],
+      "artist": "Yukie",
+      "album": "LOVE AFTER LOVE",
+      "duration_ms": 289175,
+      "apple": {}
+    },
+    {
+      "id": 1439219607,
+      "name": "a rain discretion",
+      "artists": [
+        "Sugar Plant"
+      ],
+      "artist": "Sugar Plant",
+      "album": "dryfruit",
+      "duration_ms": 323526,
+      "apple": {}
+    },
+    {
+      "id": 3993781,
+      "name": "Cang Ding",
+      "artists": [
+        "Celestial"
+      ],
+      "artist": "Celestial",
+      "album": "Spirit House",
+      "duration_ms": 290506,
+      "apple": {}
+    },
+    {
+      "id": 501251,
+      "name": "Moving On",
+      "artists": [
+        "坂本龍一"
+      ],
+      "artist": "坂本龍一",
+      "album": "Sweet Revenge",
+      "duration_ms": 341293,
+      "apple": {}
+    },
+    {
+      "id": 4281159,
+      "name": "Still Loving You (Remastered 2015)",
+      "artists": [
+        "Scorpions"
+      ],
+      "artist": "Scorpions",
+      "album": "Love At First Sting",
+      "duration_ms": 388613,
+      "apple": {}
+    },
+    {
+      "id": 409235,
+      "name": "最后の言い訳",
+      "artists": [
+        "德永英明"
+      ],
+      "artist": "德永英明",
+      "album": "一期一会",
+      "duration_ms": 379772,
+      "apple": {}
+    },
+    {
+      "id": 22716669,
+      "name": "Drain Re:act mix (English)",
+      "artists": [
+        "ELECTROCUTICA",
+        "ルシュカ"
+      ],
+      "artist": "ELECTROCUTICA / ルシュカ",
+      "album": "Hysteresis",
+      "duration_ms": 400946,
+      "apple": {}
+    },
+    {
+      "id": 27244369,
+      "name": "The Patrolman",
+      "artists": [
+        "Buckethead"
+      ],
+      "artist": "Buckethead",
+      "album": "Racks",
+      "duration_ms": 450315,
+      "apple": {}
+    },
+    {
+      "id": 20789483,
+      "name": "Fly From Here pt II - Sad Night At The Airfield",
+      "artists": [
+        "Yes"
+      ],
+      "artist": "Yes",
+      "album": "Fly From Here",
+      "duration_ms": 401480,
+      "apple": {}
+    },
+    {
+      "id": 17124463,
+      "name": "Lady Fantasy (Medley)",
+      "artists": [
+        "Camel"
+      ],
+      "artist": "Camel",
+      "album": "Mirage",
+      "duration_ms": 763746,
+      "apple": {}
+    },
+    {
+      "id": 27591560,
+      "name": "Veux Tu Danser?",
+      "artists": [
+        "Gris"
+      ],
+      "artist": "Gris",
+      "album": "Il Était une Forêt...",
+      "duration_ms": 568453,
+      "apple": {}
+    },
+    {
+      "id": 3362479698,
+      "name": "A Plea",
+      "artists": [
+        "Flea"
+      ],
+      "artist": "Flea",
+      "album": "Honora",
+      "duration_ms": 458053,
+      "apple": {}
+    },
+    {
+      "id": 469744462,
+      "name": "Nostalgia",
+      "artists": [
+        "Nocturnal Depression"
+      ],
+      "artist": "Nocturnal Depression",
+      "album": "Deathcade",
+      "duration_ms": 281936,
+      "apple": {}
+    },
+    {
+      "id": 17403547,
+      "name": "The Best Of Times",
+      "artists": [
+        "Dream Theater"
+      ],
+      "artist": "Dream Theater",
+      "album": "Black Clouds & Silver Linings [Special Edition]",
+      "duration_ms": 787866,
+      "apple": {}
+    },
+    {
+      "id": 489970031,
+      "name": "Starless Night",
+      "artists": [
+        "Dreariness"
+      ],
+      "artist": "Dreariness",
+      "album": "Fragments",
+      "duration_ms": 585693,
+      "apple": {}
+    },
+    {
+      "id": 238555,
+      "name": "于是",
+      "artists": [
+        "何欣穗"
+      ],
+      "artist": "何欣穗",
+      "album": "她的。发光摇摆",
+      "duration_ms": 289924,
+      "apple": {}
+    },
+    {
+      "id": 3416073596,
+      "name": "Aura MMXXVI",
+      "artists": [
+        "Saor"
+      ],
+      "artist": "Saor",
+      "album": "Caledonia",
+      "duration_ms": 700000,
+      "apple": {}
+    },
+    {
+      "id": 16533482,
+      "name": "Recueillement (album version)",
+      "artists": [
+        "Amesoeurs"
+      ],
+      "artist": "Amesoeurs",
+      "album": "Amesoeurs",
+      "duration_ms": 420826,
+      "apple": {}
+    },
+    {
+      "id": 1297535224,
+      "name": "Together in Death",
+      "artists": [
+        "Skyforest"
+      ],
+      "artist": "Skyforest",
+      "album": "Aftermath",
+      "duration_ms": 576056,
+      "apple": {}
+    },
+    {
+      "id": 4124474,
+      "name": "I'm a Weapon Against Myself",
+      "artists": [
+        "I'm In A Coffin"
+      ],
+      "artist": "I'm In A Coffin",
+      "album": "One Final Action",
+      "duration_ms": 450000,
+      "apple": {}
+    },
+    {
+      "id": 2753028105,
+      "name": "踏浪",
+      "artists": [
+        "DJ小女孩"
+      ],
+      "artist": "DJ小女孩",
+      "album": "节奏的主人",
+      "duration_ms": 257750,
+      "apple": {}
+    },
+    {
+      "id": 1357985428,
+      "name": "Self-Deception",
+      "artists": [
+        "Angor Animi"
+      ],
+      "artist": "Angor Animi",
+      "album": "Cyclothymia",
+      "duration_ms": 582000,
+      "apple": {}
+    },
+    {
+      "id": 1354405026,
+      "name": "Eye of Prima",
+      "artists": [
+        "Sadness"
+      ],
+      "artist": "Sadness",
+      "album": "Circle of Veins",
+      "duration_ms": 522396,
+      "apple": {}
+    },
+    {
+      "id": 4472492,
+      "name": "M.L.G",
+      "artists": [
+        "Rusuah"
+      ],
+      "artist": "Rusuah",
+      "album": "Born to be Death",
+      "duration_ms": 249000,
+      "apple": {}
+    }
+  ]
+}
