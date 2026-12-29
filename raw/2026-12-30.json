@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-30",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 287657,
+      "name": "C.J.",
+      "artists": [
+        "顺子"
+      ],
+      "artist": "顺子",
+      "album": "Shunza 顺子同名专辑",
+      "duration_ms": 314493,
+      "apple": {}
+    },
+    {
+      "id": 329542,
+      "name": "黑盒子",
+      "artists": [
+        "郑秀文"
+      ],
+      "artist": "郑秀文",
+      "album": "我应该得到",
+      "duration_ms": 298040,
+      "apple": {}
+    },
+    {
+      "id": 1469192892,
+      "name": "25",
+      "artists": [
+        "Monpig"
+      ],
+      "artist": "Monpig",
+      "album": "25",
+      "duration_ms": 208091,
+      "apple": {}
+    },
+    {
+      "id": 177275,
+      "name": "想你，醒在0:03",
+      "artists": [
+        "庾澄庆"
+      ],
+      "artist": "庾澄庆",
+      "album": "只有为你",
+      "duration_ms": 232800,
+      "apple": {}
+    },
+    {
+      "id": 22753220,
+      "name": "暗礁",
+      "artists": [
+        "paris match"
+      ],
+      "artist": "paris match",
+      "album": "after six",
+      "duration_ms": 346100,
+      "apple": {}
+    },
+    {
+      "id": 1463285888,
+      "name": "Do Me, Baby (Live)",
+      "artists": [
+        "Prince"
+      ],
+      "artist": "Prince",
+      "album": "Live At The Tokyo Dome, Japan 31 Aug '90",
+      "duration_ms": 235960,
+      "apple": {}
+    },
+    {
+      "id": 3439683500,
+      "name": "Flashbacks",
+      "artists": [
+        "Tinashe"
+      ],
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "duration_ms": 163751,
+      "apple": {}
+    },
+    {
+      "id": 301422,
+      "name": "冷冷的夏",
+      "artists": [
+        "王芷蕾"
+      ],
+      "artist": "王芷蕾",
+      "album": "盛开",
+      "duration_ms": 274468,
+      "apple": {}
+    },
+    {
+      "id": 2150323026,
+      "name": "Death Empress",
+      "artists": [
+        "Synestia",
+        "Disembodied Tyrant"
+      ],
+      "artist": "Synestia / Disembodied Tyrant",
+      "album": "The Poetic Edda",
+      "duration_ms": 228850,
+      "apple": {}
+    },
+    {
+      "id": 460628076,
+      "name": "バイバイ。",
+      "artists": [
+        "相川七瀬"
+      ],
+      "artist": "相川七瀬",
+      "album": "バイバイ。",
+      "duration_ms": 277213,
+      "apple": {}
+    },
+    {
+      "id": 2744660598,
+      "name": "Forevermore",
+      "artists": [
+        "Lorna Shore"
+      ],
+      "artist": "Lorna Shore",
+      "album": "I Feel The Everblack Festering Within Me",
+      "duration_ms": 587049,
+      "apple": {}
+    },
+    {
+      "id": 390580,
+      "name": "做爱做的事",
+      "artists": [
+        "与非门"
+      ],
+      "artist": "与非门",
+      "album": "01",
+      "duration_ms": 276000,
+      "apple": {}
+    },
+    {
+      "id": 247881,
+      "name": "情窦初开",
+      "artists": [
+        "金海心"
+      ],
+      "artist": "金海心",
+      "album": "把耳朵叫醒",
+      "duration_ms": 261773,
+      "apple": {}
+    },
+    {
+      "id": 1979876707,
+      "name": "Love On The Catwalk",
+      "artists": [
+        "Her Words Kill"
+      ],
+      "artist": "Her Words Kill",
+      "album": "Load My Revolver, Baby",
+      "duration_ms": 416835,
+      "apple": {}
+    },
+    {
+      "id": 2042529152,
+      "name": "Horoscope",
+      "artists": [
+        "具島直子"
+      ],
+      "artist": "具島直子",
+      "album": "Prism",
+      "duration_ms": 329596,
+      "apple": {}
+    },
+    {
+      "id": 230288,
+      "name": "回忆",
+      "artists": [
+        "范晓萱"
+      ],
+      "artist": "范晓萱",
+      "album": "绝世名伶",
+      "duration_ms": 290013,
+      "apple": {}
+    },
+    {
+      "id": 284795,
+      "name": "懒洋洋",
+      "artists": [
+        "齐豫"
+      ],
+      "artist": "齐豫",
+      "album": "骆驼‧飞鸟‧鱼",
+      "duration_ms": 273666,
+      "apple": {}
+    },
+    {
+      "id": 17694062,
+      "name": "Feelings",
+      "artists": [
+        "On Thorns I Lay"
+      ],
+      "artist": "On Thorns I Lay",
+      "album": "Crystal Tears",
+      "duration_ms": 424920,
+      "apple": {}
+    },
+    {
+      "id": 5256215,
+      "name": "梦见VIA",
+      "artists": [
+        "丝袜小姐"
+      ],
+      "artist": "丝袜小姐",
+      "album": "2007小草地二年级音乐同学会",
+      "duration_ms": 291996,
+      "apple": {}
+    },
+    {
+      "id": 3410745340,
+      "name": "虹",
+      "artists": [
+        "悬置"
+      ],
+      "artist": "悬置",
+      "album": "虹",
+      "duration_ms": 396857,
+      "apple": {}
+    },
+    {
+      "id": 17166435,
+      "name": "Hallowed Be Thy Name",
+      "artists": [
+        "Cradle of Filth"
+      ],
+      "artist": "Cradle of Filth",
+      "album": "Lovecraft & Witch Hearts",
+      "duration_ms": 430799,
+      "apple": {}
+    },
+    {
+      "id": 462523096,
+      "name": "Death Is the Beginning",
+      "artists": [
+        "Mors Principium Est"
+      ],
+      "artist": "Mors Principium Est",
+      "album": "Embers of a Dying World",
+      "duration_ms": 388041,
+      "apple": {}
+    },
+    {
+      "id": 3437090454,
+      "name": "Satellite",
+      "artists": [
+        "beabadoobee"
+      ],
+      "artist": "beabadoobee",
+      "album": "Pylon",
+      "duration_ms": 285424,
+      "apple": {}
+    },
+    {
+      "id": 863489140,
+      "name": "Too Late to Call an Ambulance",
+      "artists": [
+        "Psychonaut 4"
+      ],
+      "artist": "Psychonaut 4",
+      "album": "Neurasthenia",
+      "duration_ms": 367000,
+      "apple": {}
+    },
+    {
+      "id": 2097762669,
+      "name": "永恒的奥古斯都",
+      "artists": [
+        "Fayzz"
+      ],
+      "artist": "Fayzz",
+      "album": "Days Gone",
+      "duration_ms": 301846,
+      "apple": {}
+    },
+    {
+      "id": 28705239,
+      "name": "Burial",
+      "artists": [
+        "Ghost Bath"
+      ],
+      "artist": "Ghost Bath",
+      "album": "Funeral",
+      "duration_ms": 489000,
+      "apple": {}
+    },
+    {
+      "id": 294693,
+      "name": "墨绿的夜",
+      "artists": [
+        "邰肇玫"
+      ],
+      "artist": "邰肇玫",
+      "album": "空白明信片",
+      "duration_ms": 214186,
+      "apple": {}
+    },
+    {
+      "id": 4231155,
+      "name": "Diminished to the Cold",
+      "artists": [
+        "Ov Hollowness"
+      ],
+      "artist": "Ov Hollowness",
+      "album": "Diminished",
+      "duration_ms": 572055,
+      "apple": {}
+    },
+    {
+      "id": 1366827911,
+      "name": "Renegades - A Lost Generation",
+      "artists": [
+        "Equilibrium"
+      ],
+      "artist": "Equilibrium",
+      "album": "Renegades",
+      "duration_ms": 272266,
+      "apple": {}
+    },
+    {
+      "id": 19153130,
+      "name": "A Deathly Illusion",
+      "artists": [
+        "Sear Bliss"
+      ],
+      "artist": "Sear Bliss",
+      "album": "The Arcane Odyssey",
+      "duration_ms": 378640,
+      "apple": {}
+    }
+  ]
+}
