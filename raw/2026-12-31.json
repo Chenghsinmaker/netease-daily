@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-31",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 3430819156,
+      "name": "white gummy",
+      "artists": [
+        "Ayleen Valentine"
+      ],
+      "artist": "Ayleen Valentine",
+      "album": "white gummy",
+      "duration_ms": 237068,
+      "apple": {}
+    },
+    {
+      "id": 208993,
+      "name": "透明对白",
+      "artists": [
+        "曹方"
+      ],
+      "artist": "曹方",
+      "album": "黑色香水",
+      "duration_ms": 235933,
+      "apple": {}
+    },
+    {
+      "id": 1822961708,
+      "name": "FACT 2",
+      "artists": [
+        "POiSON GiRL FRiEND"
+      ],
+      "artist": "POiSON GiRL FRiEND",
+      "album": "MELTING MOMENT",
+      "duration_ms": 281766,
+      "apple": {}
+    },
+    {
+      "id": 22720707,
+      "name": "消えない夜",
+      "artists": [
+        "安全地帯"
+      ],
+      "artist": "安全地帯",
+      "album": "安全地帯Ⅳ",
+      "duration_ms": 198391,
+      "apple": {}
+    },
+    {
+      "id": 256910,
+      "name": "倾慕",
+      "artists": [
+        "林忆莲"
+      ],
+      "artist": "林忆莲",
+      "album": "感觉完美",
+      "duration_ms": 307492,
+      "apple": {}
+    },
+    {
+      "id": 17570414,
+      "name": "Ode To Solitude",
+      "artists": [
+        "Estatic Fear"
+      ],
+      "artist": "Estatic Fear",
+      "album": "Somnium Obmutum",
+      "duration_ms": 1112000,
+      "apple": {}
+    },
+    {
+      "id": 256908,
+      "name": "夜游",
+      "artists": [
+        "李心洁"
+      ],
+      "artist": "李心洁",
+      "album": "裙摆摇摇",
+      "duration_ms": 205426,
+      "apple": {}
+    },
+    {
+      "id": 1832952,
+      "name": "Nowhere",
+      "artists": [
+        "Parov Stelar"
+      ],
+      "artist": "Parov Stelar",
+      "album": "That Swing",
+      "duration_ms": 223946,
+      "apple": {}
+    },
+    {
+      "id": 290147,
+      "name": "游来游去",
+      "artists": [
+        "孙悦"
+      ],
+      "artist": "孙悦",
+      "album": "幸福沙漏",
+      "duration_ms": 254480,
+      "apple": {}
+    },
+    {
+      "id": 1386735058,
+      "name": "Nites Like This",
+      "artists": [
+        "Choir Boy"
+      ],
+      "artist": "Choir Boy",
+      "album": "Nites Like This",
+      "duration_ms": 343231,
+      "apple": {}
+    },
+    {
+      "id": 523573,
+      "name": "恋の予感",
+      "artists": [
+        "玉置浩二"
+      ],
+      "artist": "玉置浩二",
+      "album": "ワインレッドの心",
+      "duration_ms": 299400,
+      "apple": {}
+    },
+    {
+      "id": 3406125026,
+      "name": "太空人（安溥）",
+      "artists": [
+        "伤心苹果"
+      ],
+      "artist": "伤心苹果",
+      "album": "安溥",
+      "duration_ms": 391233,
+      "apple": {}
+    },
+    {
+      "id": 1336871699,
+      "name": "Ballade Auf Den Tod",
+      "artists": [
+        "Ellende"
+      ],
+      "artist": "Ellende",
+      "album": "Todbringer",
+      "duration_ms": 465546,
+      "apple": {}
+    },
+    {
+      "id": 27510199,
+      "name": "我要在穿得少少的季节和你再见(完。)",
+      "artists": [
+        "葛洛力"
+      ],
+      "artist": "葛洛力",
+      "album": "小闹剧。选集",
+      "duration_ms": 362000,
+      "apple": {}
+    },
+    {
+      "id": 3742477,
+      "name": "All Along the Watchtower",
+      "artists": [
+        "Träd, Gräs och Stenar"
+      ],
+      "artist": "Träd, Gräs och Stenar",
+      "album": "Träd, Gräs Och Stenar",
+      "duration_ms": 496306,
+      "apple": {}
+    },
+    {
+      "id": 327138,
+      "name": "什么都不要",
+      "artists": [
+        "周迅"
+      ],
+      "artist": "周迅",
+      "album": "偶遇",
+      "duration_ms": 263680,
+      "apple": {}
+    },
+    {
+      "id": 26260384,
+      "name": "恐るべき大人達",
+      "artists": [
+        "東京事変"
+      ],
+      "artist": "東京事変",
+      "album": "Hard Disk",
+      "duration_ms": 279000,
+      "apple": {}
+    },
+    {
+      "id": 551914296,
+      "name": "Honeycomb",
+      "artists": [
+        "Deafheaven"
+      ],
+      "artist": "Deafheaven",
+      "album": "Ordinary Corrupt Human Love",
+      "duration_ms": 664440,
+      "apple": {}
+    },
+    {
+      "id": 241625,
+      "name": "自说自话",
+      "artists": [
+        "胡蓓蔚"
+      ],
+      "artist": "胡蓓蔚",
+      "album": "就系",
+      "duration_ms": 271266,
+      "apple": {}
+    },
+    {
+      "id": 1301292,
+      "name": "Prophetian",
+      "artists": [
+        "Eternal Tears of Sorrow"
+      ],
+      "artist": "Eternal Tears of Sorrow",
+      "album": "A Virgin and a Whore",
+      "duration_ms": 322373,
+      "apple": {}
+    },
+    {
+      "id": 1393959986,
+      "name": "Eyeless Winter",
+      "artists": [
+        "Bloodbark"
+      ],
+      "artist": "Bloodbark",
+      "album": "Bonebranches",
+      "duration_ms": 673500,
+      "apple": {}
+    },
+    {
+      "id": 4245744,
+      "name": "Epitaphe",
+      "artists": [
+        "Pensées Nocturnes"
+      ],
+      "artist": "Pensées Nocturnes",
+      "album": "Vacuum",
+      "duration_ms": 588695,
+      "apple": {}
+    },
+    {
+      "id": 19194137,
+      "name": "Låt Oss Ta Allt Från Varandra",
+      "artists": [
+        "Shining"
+      ],
+      "artist": "Shining",
+      "album": "V . Halmstad",
+      "duration_ms": 365106,
+      "apple": {}
+    },
+    {
+      "id": 22693790,
+      "name": "Jody",
+      "artists": [
+        "山下達郎"
+      ],
+      "artist": "山下達郎",
+      "album": "Big Wave",
+      "duration_ms": 230173,
+      "apple": {}
+    },
+    {
+      "id": 4174906,
+      "name": "Impious Devious Leper Lord",
+      "artists": [
+        "Mayhem"
+      ],
+      "artist": "Mayhem",
+      "album": "Chimera",
+      "duration_ms": 338773,
+      "apple": {}
+    },
+    {
+      "id": 17443363,
+      "name": "Death, Come Near Me",
+      "artists": [
+        "Draconian"
+      ],
+      "artist": "Draconian",
+      "album": "Arcane Rain Fell",
+      "duration_ms": 922200,
+      "apple": {}
+    },
+    {
+      "id": 3426712824,
+      "name": "Encrypt",
+      "artists": [
+        "abriction"
+      ],
+      "artist": "abriction",
+      "album": "Wistful rain",
+      "duration_ms": 523079,
+      "apple": {}
+    },
+    {
+      "id": 4166764,
+      "name": "Unfurled Dead Limbs",
+      "artists": [
+        "Looking Down"
+      ],
+      "artist": "Looking Down",
+      "album": "Negative Radiance",
+      "duration_ms": 519000,
+      "apple": {}
+    },
+    {
+      "id": 117857,
+      "name": "孤独频盗",
+      "artists": [
+        "陈洁仪"
+      ],
+      "artist": "陈洁仪",
+      "album": "水底乐园",
+      "duration_ms": 310346,
+      "apple": {}
+    },
+    {
+      "id": 2061829789,
+      "name": "Equivalent Exchange",
+      "artists": [
+        "Clayton King"
+      ],
+      "artist": "Clayton King",
+      "album": "Equivalent Exchange",
+      "duration_ms": 254908,
+      "apple": {}
+    }
+  ]
+}
