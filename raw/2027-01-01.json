@@ -1,0 +1,339 @@
+{
+  "date": "2027-01-01",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 27536479,
+      "name": "Whatever Happens",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "artist": "Michael Jackson",
+      "album": "The Indispensable Collection",
+      "duration_ms": 296733,
+      "apple": {}
+    },
+    {
+      "id": 865849,
+      "name": "Unfinished",
+      "artists": [
+        "X JAPAN"
+      ],
+      "artist": "X JAPAN",
+      "album": "BALLAD COLLECTION",
+      "duration_ms": 268733,
+      "apple": {}
+    },
+    {
+      "id": 212526,
+      "name": "夜幕 (Night)",
+      "artists": [
+        "陈冠蒨"
+      ],
+      "artist": "陈冠蒨",
+      "album": "欲言又止",
+      "duration_ms": 405293,
+      "apple": {}
+    },
+    {
+      "id": 22724414,
+      "name": "すべてが冬の色",
+      "artists": [
+        "原みどり"
+      ],
+      "artist": "原みどり",
+      "album": "MiDo",
+      "duration_ms": 329386,
+      "apple": {}
+    },
+    {
+      "id": 25641657,
+      "name": "给我一段仁爱路",
+      "artists": [
+        "彭羚"
+      ],
+      "artist": "彭羚",
+      "album": "一枝花",
+      "duration_ms": 254722,
+      "apple": {}
+    },
+    {
+      "id": 4216151,
+      "name": "Nyktalgia",
+      "artists": [
+        "Nyktalgia"
+      ],
+      "artist": "Nyktalgia",
+      "album": "Peisithanatos",
+      "duration_ms": 698280,
+      "apple": {}
+    },
+    {
+      "id": 22683615,
+      "name": "so",
+      "artists": [
+        "advantage Lucy"
+      ],
+      "artist": "advantage Lucy",
+      "album": "Have a Good Journey - the best of advantage Lucy 1996-2000",
+      "duration_ms": 364333,
+      "apple": {}
+    },
+    {
+      "id": 25769490,
+      "name": "Kisses in the Wind",
+      "artists": [
+        "王菲"
+      ],
+      "artist": "王菲",
+      "album": "Coming Home",
+      "duration_ms": 243000,
+      "apple": {}
+    },
+    {
+      "id": 1466774084,
+      "name": "**** The World",
+      "artists": [
+        "Richard Cheese",
+        "Richard Cheese & Lounge Against The Machine"
+      ],
+      "artist": "Richard Cheese / Richard Cheese & Lounge Against The Machine",
+      "album": "Numbers Of The Beast",
+      "duration_ms": 142236,
+      "apple": {}
+    },
+    {
+      "id": 316109,
+      "name": "花与虫",
+      "artists": [
+        "杨乃文"
+      ],
+      "artist": "杨乃文",
+      "album": "One",
+      "duration_ms": 288026,
+      "apple": {}
+    },
+    {
+      "id": 2142258848,
+      "name": "How to Enjoy Life?",
+      "artists": [
+        "Blade and Bath"
+      ],
+      "artist": "Blade and Bath",
+      "album": "Rotten in Loneliness",
+      "duration_ms": 337515,
+      "apple": {}
+    },
+    {
+      "id": 67421,
+      "name": "漩涡",
+      "artists": [
+        "陈辉阳"
+      ],
+      "artist": "陈辉阳",
+      "album": "Demo Collection Volume 1 Favorites",
+      "duration_ms": 180026,
+      "apple": {}
+    },
+    {
+      "id": 343187,
+      "name": "爱不持久",
+      "artists": [
+        "小S"
+      ],
+      "artist": "小S",
+      "album": "变态少女",
+      "duration_ms": 251106,
+      "apple": {}
+    },
+    {
+      "id": 343294,
+      "name": "Lost In L.A.",
+      "artists": [
+        "at17"
+      ],
+      "artist": "at17",
+      "album": "Kiss Kiss Kiss",
+      "duration_ms": 202493,
+      "apple": {}
+    },
+    {
+      "id": 17559346,
+      "name": "Misanthropolis",
+      "artists": [
+        "Noumena"
+      ],
+      "artist": "Noumena",
+      "album": "Anatomy of Life",
+      "duration_ms": 258240,
+      "apple": {}
+    },
+    {
+      "id": 421908,
+      "name": "GOOD BYE",
+      "artists": [
+        "hide"
+      ],
+      "artist": "hide",
+      "album": "We Love hide～The Best in The World～",
+      "duration_ms": 238573,
+      "apple": {}
+    },
+    {
+      "id": 543656086,
+      "name": "爱可留痕",
+      "artists": [
+        "莫文蔚"
+      ],
+      "artist": "莫文蔚",
+      "album": "滚石院线2 (香港版)",
+      "duration_ms": 318066,
+      "apple": {}
+    },
+    {
+      "id": 17603408,
+      "name": "Forget Not",
+      "artists": [
+        "Ne Obliviscaris"
+      ],
+      "artist": "Ne Obliviscaris",
+      "album": "Portal of I",
+      "duration_ms": 720413,
+      "apple": {}
+    },
+    {
+      "id": 469699547,
+      "name": "Anthem to Self Destruction",
+      "artists": [
+        "Nocturnal Depression"
+      ],
+      "artist": "Nocturnal Depression",
+      "album": "Deathcade",
+      "duration_ms": 453578,
+      "apple": {}
+    },
+    {
+      "id": 259810,
+      "name": "不怕付出",
+      "artists": [
+        "蓝心湄"
+      ],
+      "artist": "蓝心湄",
+      "album": "你开心了湄？",
+      "duration_ms": 279160,
+      "apple": {}
+    },
+    {
+      "id": 223705,
+      "name": "再见,我爱你",
+      "artists": [
+        "丁薇"
+      ],
+      "artist": "丁薇",
+      "album": "亲爱的丁薇",
+      "duration_ms": 259733,
+      "apple": {}
+    },
+    {
+      "id": 230369,
+      "name": "消失",
+      "artists": [
+        "范晓萱"
+      ],
+      "artist": "范晓萱",
+      "album": "纯挚年代",
+      "duration_ms": 279200,
+      "apple": {}
+    },
+    {
+      "id": 3383144746,
+      "name": "让我飞吧",
+      "artists": [
+        "劣"
+      ],
+      "artist": "劣",
+      "album": "垃圾场",
+      "duration_ms": 320176,
+      "apple": {}
+    },
+    {
+      "id": 595448,
+      "name": "David Hamilton",
+      "artists": [
+        "カヒミ・カリィ"
+      ],
+      "artist": "カヒミ・カリィ",
+      "album": "Tiny King Kong",
+      "duration_ms": 252000,
+      "apple": {}
+    },
+    {
+      "id": 2697690494,
+      "name": "ssaytt nanst jait souq ssa jattjays tait qai vûtt qiqjaysjouva qunaiqû, ssètt tais souq viqsès naytt sût viqsat jè vaysjautt",
+      "artists": [
+        "Coffret de Bijoux"
+      ],
+      "artist": "Coffret de Bijoux",
+      "album": "qunaiqû nèjautsè",
+      "duration_ms": 738168,
+      "apple": {}
+    },
+    {
+      "id": 26239912,
+      "name": "Valhalla",
+      "artists": [
+        "Heaven Shall Burn"
+      ],
+      "artist": "Heaven Shall Burn",
+      "album": "Veto",
+      "duration_ms": 330000,
+      "apple": {}
+    },
+    {
+      "id": 208967,
+      "name": "青春",
+      "artists": [
+        "陈珊妮"
+      ],
+      "artist": "陈珊妮",
+      "album": "I Love You, John",
+      "duration_ms": 208332,
+      "apple": {}
+    },
+    {
+      "id": 26192668,
+      "name": "Madness",
+      "artists": [
+        "Dreariness"
+      ],
+      "artist": "Dreariness",
+      "album": "My Mind is too Weak to Forget",
+      "duration_ms": 601000,
+      "apple": {}
+    },
+    {
+      "id": 1464455443,
+      "name": "Sana Sana Sana, Cura Cura Cura",
+      "artists": [
+        "Psychonaut 4"
+      ],
+      "artist": "Psychonaut 4",
+      "album": "Beautyfall",
+      "duration_ms": 504484,
+      "apple": {}
+    },
+    {
+      "id": 3894279,
+      "name": "Faiblesse Des Sens",
+      "artists": [
+        "Amesoeurs"
+      ],
+      "artist": "Amesoeurs",
+      "album": "Ruines humaines",
+      "duration_ms": 300930,
+      "apple": {}
+    }
+  ]
+}
