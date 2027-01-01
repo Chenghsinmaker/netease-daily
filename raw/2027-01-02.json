@@ -1,0 +1,343 @@
+{
+  "date": "2027-01-02",
+  "storefront": "hk",
+  "total": 30,
+  "matched": 0,
+  "songs": [
+    {
+      "id": 478736315,
+      "name": "Помоги Мне Понять",
+      "artists": [
+        "Lunatii"
+      ],
+      "artist": "Lunatii",
+      "album": "Elimino",
+      "duration_ms": 367582,
+      "apple": {}
+    },
+    {
+      "id": 306733,
+      "name": "Falling",
+      "artists": [
+        "许美静"
+      ],
+      "artist": "许美静",
+      "album": "静电",
+      "duration_ms": 248080,
+      "apple": {}
+    },
+    {
+      "id": 316729,
+      "name": "ㄛㄛ",
+      "artists": [
+        "伊能静"
+      ],
+      "artist": "伊能静",
+      "album": "关不住",
+      "duration_ms": 287773,
+      "apple": {}
+    },
+    {
+      "id": 3413659448,
+      "name": "フラメンコ（デモ）",
+      "artists": [
+        "betcover!!"
+      ],
+      "artist": "betcover!!",
+      "album": "フラメンコ（デモ）",
+      "duration_ms": 278662,
+      "apple": {}
+    },
+    {
+      "id": 3438952462,
+      "name": "时候到溜( LIVE 2020)",
+      "artists": [
+        "舌头"
+      ],
+      "artist": "舌头",
+      "album": "时候到溜——舌头乐队LIVE",
+      "duration_ms": 468000,
+      "apple": {}
+    },
+    {
+      "id": 3454208976,
+      "name": "blocking a scene you can't remember",
+      "artists": [
+        "PISS"
+      ],
+      "artist": "PISS",
+      "album": "you made me / skin on linen",
+      "duration_ms": 289262,
+      "apple": {}
+    },
+    {
+      "id": 3317628220,
+      "name": "我想要的只有我能够",
+      "artists": [
+        "温格华生"
+      ],
+      "artist": "温格华生",
+      "album": "我想要的只有我能够",
+      "duration_ms": 310964,
+      "apple": {}
+    },
+    {
+      "id": 2092281819,
+      "name": "Ancora, ancora, ancora (Extended Version) [Mark Ronson Remix]",
+      "artists": [
+        "Mina"
+      ],
+      "artist": "Mina",
+      "album": "Ancora, ancora, ancora (Mark Ronson Remix)",
+      "duration_ms": 345143,
+      "apple": {}
+    },
+    {
+      "id": 187402,
+      "name": "午后红茶",
+      "artists": [
+        "张国荣"
+      ],
+      "artist": "张国荣",
+      "album": "大热",
+      "duration_ms": 313240,
+      "apple": {}
+    },
+    {
+      "id": 363409,
+      "name": "期待",
+      "artists": [
+        "轮回乐队"
+      ],
+      "artist": "轮回乐队",
+      "album": "期待",
+      "duration_ms": 259066,
+      "apple": {}
+    },
+    {
+      "id": 22709338,
+      "name": "ファースト・スノウ",
+      "artists": [
+        "陣内大蔵"
+      ],
+      "artist": "陣内大蔵",
+      "album": "コンプリートアルバム",
+      "duration_ms": 317533,
+      "apple": {}
+    },
+    {
+      "id": 175956,
+      "name": "想念",
+      "artists": [
+        "袁惟仁",
+        "黄淑惠"
+      ],
+      "artist": "袁惟仁 / 黄淑惠",
+      "album": "你不知道的我",
+      "duration_ms": 226613,
+      "apple": {}
+    },
+    {
+      "id": 306557,
+      "name": "You Love Me",
+      "artists": [
+        "许哲珮"
+      ],
+      "artist": "许哲珮",
+      "album": "雪人",
+      "duration_ms": 221840,
+      "apple": {}
+    },
+    {
+      "id": 273912,
+      "name": "玫瑰奴隶",
+      "artists": [
+        "林二汶"
+      ],
+      "artist": "林二汶",
+      "album": "林二汶 Eman Lam",
+      "duration_ms": 261688,
+      "apple": {}
+    },
+    {
+      "id": 2075594037,
+      "name": "Reincarnation No.9 - Fire, walk with me.",
+      "artists": [
+        "world's end girlfriend"
+      ],
+      "artist": "world's end girlfriend",
+      "album": "Resistance & The Blessing",
+      "duration_ms": 308668,
+      "apple": {}
+    },
+    {
+      "id": 207503,
+      "name": "深陷",
+      "artists": [
+        "比莉"
+      ],
+      "artist": "比莉",
+      "album": "傻瓜就是我",
+      "duration_ms": 300466,
+      "apple": {}
+    },
+    {
+      "id": 1987826643,
+      "name": "あなたを許すのは難しい",
+      "artists": [
+        "Macroblank"
+      ],
+      "artist": "Macroblank",
+      "album": "痛​み​の​永​遠",
+      "duration_ms": 358191,
+      "apple": {}
+    },
+    {
+      "id": 92894,
+      "name": "静静的生活",
+      "artists": [
+        "黄立行",
+        "陈绮贞"
+      ],
+      "artist": "黄立行 / 陈绮贞",
+      "album": "蓝调",
+      "duration_ms": 298000,
+      "apple": {}
+    },
+    {
+      "id": 4021267,
+      "name": "Where Dead Angels Lie",
+      "artists": [
+        "Dissection"
+      ],
+      "artist": "Dissection",
+      "album": "Storm of the Light's Bane",
+      "duration_ms": 353593,
+      "apple": {}
+    },
+    {
+      "id": 19796812,
+      "name": "Journey to the End",
+      "artists": [
+        "Windir"
+      ],
+      "artist": "Windir",
+      "album": "1184",
+      "duration_ms": 574432,
+      "apple": {}
+    },
+    {
+      "id": 26842977,
+      "name": "Crown of Horns",
+      "artists": [
+        "Cryptopsy"
+      ],
+      "artist": "Cryptopsy",
+      "album": "None So Vile",
+      "duration_ms": 237533,
+      "apple": {}
+    },
+    {
+      "id": 501008,
+      "name": "A Day in the Park",
+      "artists": [
+        "坂本龍一"
+      ],
+      "artist": "坂本龍一",
+      "album": "スムーチー",
+      "duration_ms": 322066,
+      "apple": {}
+    },
+    {
+      "id": 1350263719,
+      "name": "Unholy Gravebirth",
+      "artists": [
+        "Infant Annihilator"
+      ],
+      "artist": "Infant Annihilator",
+      "album": "The Elysian Grandeval Galèriarch",
+      "duration_ms": 288085,
+      "apple": {}
+    },
+    {
+      "id": 1835156559,
+      "name": "Swordsman",
+      "artists": [
+        "Këkht Aräkh"
+      ],
+      "artist": "Këkht Aräkh",
+      "album": "Pale Swordsman",
+      "duration_ms": 172408,
+      "apple": {}
+    },
+    {
+      "id": 22379499,
+      "name": "The Promise",
+      "artists": [
+        "Krypteria"
+      ],
+      "artist": "Krypteria",
+      "album": "Bloodangel's Cry",
+      "duration_ms": 249182,
+      "apple": {}
+    },
+    {
+      "id": 18347974,
+      "name": "Equivalence",
+      "artists": [
+        "Insomnium"
+      ],
+      "artist": "Insomnium",
+      "album": "Across The Dark",
+      "duration_ms": 198013,
+      "apple": {}
+    },
+    {
+      "id": 2113533302,
+      "name": "Exofilth 2.0",
+      "artists": [
+        "Distant",
+        "Within Destruction"
+      ],
+      "artist": "Distant / Within Destruction",
+      "album": "Exofilth 2.0",
+      "duration_ms": 214923,
+      "apple": {}
+    },
+    {
+      "id": 21251143,
+      "name": "Bleed",
+      "artists": [
+        "Meshuggah"
+      ],
+      "artist": "Meshuggah",
+      "album": "ObZen",
+      "duration_ms": 442733,
+      "apple": {}
+    },
+    {
+      "id": 3378867786,
+      "name": "Ne Plus Ultra",
+      "artists": [
+        "ear"
+      ],
+      "artist": "ear",
+      "album": "Rumspringa",
+      "duration_ms": 169285,
+      "apple": {}
+    },
+    {
+      "id": 2625379030,
+      "name": "HOLLYWOOD SUICIDE",
+      "artists": [
+        "Ghøstkid",
+        "SETYØURSAILS",
+        "Within Destruction"
+      ],
+      "artist": "Ghøstkid / SETYØURSAILS / Within Destruction",
+      "album": "HOLLYWOOD SUICIDE",
+      "duration_ms": 202161,
+      "apple": {}
+    }
+  ]
+}
